@@ -1,0 +1,17 @@
+# Rahasia — JANGAN di-commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Cache parsing per halaman (bisa dibuat ulang)
+task_a_rag/data/cache/
+
+# Vector DB (dibuat ulang saat ingestion)
+task_a_rag/data/chroma/
+
+.ipynb_checkpoints/
+.DS_Store

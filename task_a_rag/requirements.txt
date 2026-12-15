@@ -1,0 +1,18 @@
+# Python >= 3.11
+# --- Tahap 1: parsing ---
+pymupdf>=1.24
+langchain-core>=1.0
+langchain-google-genai>=4.0
+google-genai>=1.0          # dipakai langsung oleh scripts/list_models.py
+pydantic>=2.0
+python-dotenv>=1.0
+
+# --- Tahap 2: chunking & vector database ---
+langchain-text-splitters>=1.0
+langchain-chroma>=1.0
+chromadb>=1.0
+
+# --- Tahap 3: REST API ---
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9    # wajib untuk upload file (UploadFile) di FastAPI

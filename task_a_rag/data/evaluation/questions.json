@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "question": "Apa saja peran Unit Pelindungan Nasabah menurut peraturan POJK No. 22 Tahun 2023?",
+    "expected_page": 7,
+    "expected_type": "text",
+    "must_contain": ["Mensosialisasikan", "Literasi dan Inklusi Keuangan"],
+    "reference": "9 tanggung jawab: sosialisasi prinsip pelindungan nasabah ke pegawai; koordinasi perencanaan & pelaksanaan kepatuhan; koordinasi pemantauan & evaluasi kepatuhan; melapor & memberi rekomendasi ke Direksi; koordinasi penyusunan & penyampaian laporan; menerima, menangani, menyelesaikan pengaduan; menyusun materi penanganan pengaduan; penghubung pengaduan ke OJK/otoritas lain; kegiatan literasi & inklusi keuangan.",
+    "answer_checks": ["sosialisasi", "literasi", "pengaduan", "direksi"]
+  },
+  {
+    "id": 2,
+    "question": "Jika Bank Mandiri menggunakan jasa Perusahaan Jasa Penagihan untuk menagih debitur, apakah penagihan boleh dilakukan pada jam 21.00 ?",
+    "expected_page": 7,
+    "expected_type": "text",
+    "must_contain": ["08.00", "20.00"],
+    "reference": "Tidak boleh. Penagihan melalui Perusahaan Jasa Penagihan hanya dapat dilakukan pukul 08.00 sampai 20.00 waktu wilayah domisili debitur.",
+    "answer_checks": ["\\btidak\\b", "20[.:]00"]
+  },
+  {
+    "id": 3,
+    "question": "Berapa nominal dan persentase pertumbuhan kredit yang diberikan di sektor tambang dan konstruksi?",
+    "expected_page": 4,
+    "expected_type": "table",
+    "must_contain": ["11.614.853", "8.264.848"],
+    "reference": "Tambang: 145.571.176 -> 157.186.029 (Rp juta), tumbuh 11.614.853 (7,98%). Konstruksi: 99.883.788 -> 108.148.636, tumbuh 8.264.848 (8,27%).",
+    "answer_checks": ["11[.,]614[.,]853|11,6\\d?\\s*triliun", "7,98", "8[.,]264[.,]848|8,2\\d?\\s*triliun", "8,27"]
+  },
+  {
+    "id": 4,
+    "question": "Sebutkan presentase komposisi dana pihak ketiga (DPK) di Bank Mandiri pada tahun 2024 dan 2025?",
+    "expected_page": 6,
+    "expected_type": "chart",
+    "must_contain": ["Giro dan Giro Wadiah: 39,31%", "Giro dan Giro Wadiah: 36,66%"],
+    "reference": "2024: Giro & Giro Wadiah 39,31%, Tabungan & Tabungan Wadiah 40,12%, Deposito Berjangka 20,57%. 2025: Giro 36,66%, Tabungan 34,23%, Deposito 29,11%.",
+    "answer_checks": [
+      "giro[^\\n]{0,80}39,31|39,31[^\\n]{0,40}giro",
+      "tabungan[^\\n]{0,80}40,12|40,12[^\\n]{0,40}tabungan",
+      "deposito[^\\n]{0,80}20,57|20,57[^\\n]{0,40}deposito",
+      "giro[^\\n]{0,80}36,66|36,66[^\\n]{0,40}giro",
+      "tabungan[^\\n]{0,80}34,23|34,23[^\\n]{0,40}tabungan",
+      "deposito[^\\n]{0,80}29,11|29,11[^\\n]{0,40}deposito"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Bagaimana alur penganganan nasabah di bank mandiri jika terdapat laporan pengaduan?",
+    "expected_page": 8,
+    "expected_type": "infographic",
+    "must_contain": ["Menyampaikan pengaduan", "Menerima hasil pengaduan"],
+    "reference": "Nasabah menyampaikan pengaduan (media massa, telepon, email, media sosial, surat, cabang) -> menerima pengaduan & verifikasi, input pengaduan -> sistem pengaduan -> investigasi & membuat keputusan -> update hasil investigasi ke dalam sistem -> menginfokan hasil investigasi kepada nasabah -> nasabah menerima hasil pengaduan.",
+    "answer_checks": ["menyampaikan", "verifikasi", "investigasi", "menginfokan|menginformasikan|memberitahu", "menerima hasil"]
+  },
+  {
+    "id": 6,
+    "question": "Apa saja saluran pengaduan yang disediakan oleh Bank Mandiri?",
+    "expected_page": 9,
+    "expected_type": "image",
+    "must_contain": ["14000", "0811-8414-000"],
+    "reference": "Mandiri Call 14000 (24 jam); Akun X mandiricare & @bankmandiri; WhatsApp MITA 0811-8414-000; website bankmandiri.co.id menu contact us; Facebook Mandiri Care & Bank Mandiri; kantor cabang di seluruh Indonesia; email mandiricare@bankmandiri.co.id; Instagram @bankmandiri; surat resmi (diantar langsung/pos).",
+    "answer_checks": ["14000", "0811-8414-000", "mandiricare@bankmandiri\\.co\\.id", "instagram", "facebook", "whatsapp", "surat"]
+  }
+]

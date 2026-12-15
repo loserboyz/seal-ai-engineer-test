@@ -1,0 +1,404 @@
+[
+  {
+    "question": "Apa saja peran Unit Pelindungan Nasabah menurut peraturan POJK No. 22 Tahun 2023?",
+    "answer": "Berdasarkan dokumen, Unit Pelindungan Nasabah dibentuk sejak Oktober 2022 sesuai dengan ketentuan POJK No. 22 Tahun 2023 dan PBI No. 3 Tahun 2023, yang memiliki tanggung jawab dan peran sebagai berikut: 1. Mensosialisasikan prinsip Pelindungan Nasabah kepada seluruh Pegawai Bank. 2. Mengoordinasikan perencanaan dan pelaksanaan kepatuhan Bank terhadap ketentuan Pelindungan Nasabah. 3. Mengoordinasikan pemantauan dan evaluasi pelaksanaan kepatuhan Bank terhadap ketentuan Pelindungan Nasabah. 4. Melaporkan implementasi serta memberikan rekomendasi perbaikan dan pengembangan kepada Direksi terkait Pelindungan Nasabah. 5. Mengoordinasikan penyusunan dan penyampaian laporan terkait Pelindungan Nasabah. 6. Menerima, menangani dan menyelesaikan Pengaduan yang disampaikan oleh Nasabah. 7. Menyusun materi penanganan Pengaduan yang akan dicantumkan dalam laporan tahunan, laman (website), dan/atau media lain yang dikelola secara resmi oleh Bank. 8. Menjadi penghubung penanganan Pengaduan yang disampaikan Nasabah kepada Otoritas Jasa Keuangan dan/atau otoritas lainnya. 9. Menjalankan kegiatan untuk meningkatkan Literasi dan Inklusi Keuangan (Hal. 7).",
+    "found": true,
+    "cited_pages": [
+      7
+    ],
+    "sources": [
+      {
+        "rank": 1,
+        "page": 7,
+        "printed_page": 878,
+        "type": "text",
+        "title": "Pelindungan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7537,
+        "excerpt": "[Halaman 7 | LAPORAN PELAKSANAAN ESG | Teks]\n## Pelindungan Nasabah\nSebagai bagian dari komitmennya dalam menjaga kepercayaan nasabah, Bank Mandiri menerapkan Kebijakan Operasional Bank yang mengatur pelaksanaan fungsi pelindungan nasabah dan dijabarkan lebih lanjut dalam ketentuan internal di setia"
+      },
+      {
+        "rank": 2,
+        "page": 7,
+        "printed_page": 878,
+        "type": "text",
+        "title": "Pelindungan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.6463,
+        "excerpt": "[Halaman 7 | LAPORAN PELAKSANAAN ESG | Teks]\n## Pelindungan Nasabah\nMelengkapi hal tersebut, Bank Mandiri juga turut mengatur hak Kreditur untuk:\n1. Memperoleh penjelasan yang cukup tentang karakteristik produk.\n2. Mengakses syarat dan ketentuan produk dana melalui website Bank Mandiri.\n3. Mendapatk"
+      },
+      {
+        "rank": 3,
+        "page": 8,
+        "printed_page": 879,
+        "type": "text",
+        "title": "Program Literasi Keuangan",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.6398,
+        "excerpt": "[Halaman 8 | LAPORAN PELAKSANAAN ESG | Teks]\n## Program Literasi Keuangan\nSelain itu, Bank Mandiri juga memiliki kebijakan internal terkait aktivitas pemasaran dan komunikasi produk yang disusun sesuai ketentuan regulator, termasuk POJK No. 22 Tahun 2023, Pedoman Iklan Jasa Keuangan OJK, dan PADK No"
+      },
+      {
+        "rank": 4,
+        "page": 8,
+        "printed_page": 879,
+        "type": "text",
+        "title": "Pelatihan Pegawai dan Penanganan Pengaduan",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.639,
+        "excerpt": "[Halaman 8 | LAPORAN PELAKSANAAN ESG | Teks]\n## Pelatihan Pegawai dan Penanganan Pengaduan\nBank Mandiri secara konsisten menyelenggarakan pelatihan bagi pegawai guna memperkuat kemampuan dalam memberikan pelindungan nasabah, sebagaimana tercantum dalam Laporan Tahunan dan Laporan Keberlanjutan Bank "
+      },
+      {
+        "rank": 5,
+        "page": 7,
+        "printed_page": 878,
+        "type": "text",
+        "title": "Pelindungan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.6375,
+        "excerpt": "[Halaman 7 | LAPORAN PELAKSANAAN ESG | Teks]\n## Pelindungan Nasabah\nSelain itu, Bank Mandiri menetapkan kebijakan penagihan utang yang menjamin pemenuhan hak-hak debitur sebagaimana diatur dalam:\n1. Kebijakan Perkreditan Bank Mandiri dengan perubahan terakhir ditandatangani oleh Direksi dan berlaku "
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 14502,
+    "id": 1,
+    "expected_page": 7,
+    "missing_checks": [],
+    "page_ok": true,
+    "passed": true
+  },
+  {
+    "question": "Jika Bank Mandiri menggunakan jasa Perusahaan Jasa Penagihan untuk menagih debitur, apakah penagihan boleh dilakukan pada jam 21.00 ?",
+    "answer": "Tidak, penagihan tidak boleh dilakukan pada jam 21.00. Berdasarkan aturan Bank Mandiri, penagihan melalui Perusahaan Jasa Penagihan hanya dapat dilakukan pada pukul 08.00 sampai dengan pukul 20.00 waktu wilayah domisili debitur (Hal. 7).",
+    "found": true,
+    "cited_pages": [
+      7
+    ],
+    "sources": [
+      {
+        "rank": 1,
+        "page": 7,
+        "printed_page": 878,
+        "type": "text",
+        "title": "Pelindungan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7943,
+        "excerpt": "[Halaman 7 | LAPORAN PELAKSANAAN ESG | Teks]\n## Pelindungan Nasabah\nSelain itu, Bank Mandiri menetapkan kebijakan penagihan utang yang menjamin pemenuhan hak-hak debitur sebagaimana diatur dalam:\n1. Kebijakan Perkreditan Bank Mandiri dengan perubahan terakhir ditandatangani oleh Direksi dan berlaku "
+      },
+      {
+        "rank": 2,
+        "page": 7,
+        "printed_page": 878,
+        "type": "text",
+        "title": "Pelindungan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.6919,
+        "excerpt": "[Halaman 7 | LAPORAN PELAKSANAAN ESG | Teks]\n## Pelindungan Nasabah\nMelengkapi hal tersebut, Bank Mandiri juga turut mengatur hak Kreditur untuk:\n1. Memperoleh penjelasan yang cukup tentang karakteristik produk.\n2. Mengakses syarat dan ketentuan produk dana melalui website Bank Mandiri.\n3. Mendapatk"
+      },
+      {
+        "rank": 3,
+        "page": 8,
+        "printed_page": 879,
+        "type": "text",
+        "title": "Langkah Penyelamatan Kredit",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.6725,
+        "excerpt": "[Halaman 8 | LAPORAN PELAKSANAAN ESG | Teks]\n## Langkah Penyelamatan Kredit\nJika hasil peninjauan menunjukkan adanya indikasi penurunan kualitas, Bank Mandiri akan melakukan langkah penyelamatan kredit terhadap debitur yang masih memiliki prospek usaha dan kemampuan membayar. Upaya ini bertujuan mem"
+      },
+      {
+        "rank": 4,
+        "page": 9,
+        "printed_page": 880,
+        "type": "image",
+        "title": "Saluran Pengaduan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.6685,
+        "excerpt": "[Halaman 9 | LAPORAN PELAKSANAAN ESG | Gambar]\n## Saluran Pengaduan Nasabah\nUntuk memastikan kemudahan bagi nasabah dalam menyampaikan keluhan, Bank Mandiri menyediakan berbagai saluran pengaduan yang dapat diakses secara lisan maupun tertulis, antara lain: 1. Mandiri Call Layanan 14000 (24 jam mela"
+      },
+      {
+        "rank": 5,
+        "page": 8,
+        "printed_page": 879,
+        "type": "text",
+        "title": "Pelatihan Pegawai dan Penanganan Pengaduan",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.6624,
+        "excerpt": "[Halaman 8 | LAPORAN PELAKSANAAN ESG | Teks]\n## Pelatihan Pegawai dan Penanganan Pengaduan\nBank Mandiri secara konsisten menyelenggarakan pelatihan bagi pegawai guna memperkuat kemampuan dalam memberikan pelindungan nasabah, sebagaimana tercantum dalam Laporan Tahunan dan Laporan Keberlanjutan Bank "
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 1906,
+    "id": 2,
+    "expected_page": 7,
+    "missing_checks": [],
+    "page_ok": true,
+    "passed": true
+  },
+  {
+    "question": "Berapa nominal dan persentase pertumbuhan kredit yang diberikan di sektor tambang dan konstruksi?",
+    "answer": "Berdasarkan sektor ekonomi pada tahun 2025, nominal dan persentase pertumbuhan kredit yang diberikan adalah sebagai berikut:\n1. Sektor Tambang: Pertumbuhan nominal sebesar 11.614.853 juta (≈ Rp11,61 triliun) atau tumbuh sebesar 7,98% (Hal. 4).\n2. Sektor Konstruksi: Pertumbuhan nominal sebesar 8.264.848 juta (≈ Rp8,26 triliun) atau tumbuh sebesar 8,27% (Hal. 4).",
+    "found": true,
+    "cited_pages": [
+      4
+    ],
+    "sources": [
+      {
+        "rank": 1,
+        "page": 4,
+        "printed_page": 333,
+        "type": "table",
+        "title": "KREDIT YANG DIBERIKAN DAN PIUTANG/PEMBIAYAAN SYARIAH BERDASARKAN SEKTOR EKONOMI (DALAM RP JUTA)",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7326,
+        "excerpt": "[Halaman 4 | ANALISIS & PEMBAHASAN MANAJEMEN | Tabel]\n## KREDIT YANG DIBERIKAN DAN PIUTANG/PEMBIAYAAN SYARIAH BERDASARKAN SEKTOR EKONOMI (DALAM RP JUTA)\n| Sektor Ekonomi | 2024 | 2025 | Pertumbuhan Nominal | Pertumbuhan % |\n| --- | --- | --- | --- | --- |\n| Industri | 198.299.361 | 217.086.468 | 18."
+      },
+      {
+        "rank": 2,
+        "page": 4,
+        "printed_page": 333,
+        "type": "text",
+        "title": "Analisis & Pembahasan Manajemen",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7052,
+        "excerpt": "[Halaman 4 | ANALISIS & PEMBAHASAN MANAJEMEN | Teks]\n## Analisis & Pembahasan Manajemen\nBerdasarkan sektor ekonomi, kredit dan piutang/pembiayaan syariah lima terbesar pada Desember 2025 yakni sektor industri senilai Rp217,09 triliun, pertanian Rp203,99 triliun, perdagangan, restoran, dan hotel Rp20"
+      },
+      {
+        "rank": 3,
+        "page": 3,
+        "printed_page": 332,
+        "type": "text",
+        "title": "Kredit yang Diberikan dan Piutang/Pembiayaan Syariah Berdasarkan Jenisnya",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.6776,
+        "excerpt": "[Halaman 3 | ANALISIS & PEMBAHASAN MANAJEMEN | Teks]\n## Kredit yang Diberikan dan Piutang/Pembiayaan Syariah Berdasarkan Jenisnya\nBerdasarkan jenisnya, pertumbuhan penyaluran kredit dan piutang/pembiayaan syariah Bank Mandiri didorong oleh kenaikan dari jenis kredit dan pembiayaan. Terdapat 3 jenis "
+      },
+      {
+        "rank": 4,
+        "page": 5,
+        "printed_page": 334,
+        "type": "chart",
+        "title": "KOMPOSISI RESTRUKTURISASI KREDIT DAN KOLEKTIBILITAS",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.6689,
+        "excerpt": "[Halaman 5 | ANALISIS & PEMBAHASAN MANAJEMEN | Subbab: Restrukturisasi Kredit | Grafik]\n## KOMPOSISI RESTRUKTURISASI KREDIT DAN KOLEKTIBILITAS\n### Restrukturisasi Kredit\nBank Mandiri melakukan restrukturisasi kredit melalui skema perpanjangan jangka waktu kredit, perpanjangan jangka waktu dan penuru"
+      },
+      {
+        "rank": 5,
+        "page": 3,
+        "printed_page": 332,
+        "type": "text",
+        "title": "Kredit yang Diberikan dan Piutang/Pembiayaan Syariah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.6673,
+        "excerpt": "[Halaman 3 | ANALISIS & PEMBAHASAN MANAJEMEN | Teks]\n## Kredit yang Diberikan dan Piutang/Pembiayaan Syariah\nPenyaluran kredit dan piutang/pembiayaan syariah oleh Bank Mandiri sebesar Rp1.849,97 triliun pada Desember 2025, tumbuh 13,97% (ytd) dibanding tahun 2024 sebesar Rp1.623,22 triliun. Berdasar"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 2358,
+    "id": 3,
+    "expected_page": 4,
+    "missing_checks": [],
+    "page_ok": true,
+    "passed": true
+  },
+  {
+    "question": "Sebutkan presentase komposisi dana pihak ketiga (DPK) di Bank Mandiri pada tahun 2024 dan 2025?",
+    "answer": "Komposisi persentase dana pihak ketiga (DPK) di Bank Mandiri adalah sebagai berikut. Tahun 2024: Tabungan dan Tabungan Wadiah sebesar 40,12%, Giro dan Giro Wadiah sebesar 39,31%, dan Deposito Berjangka sebesar 20,57%. Tahun 2025: Giro dan Giro Wadiah sebesar 36,66%, Tabungan dan Tabungan Wadiah sebesar 34,23%, dan Deposito Berjangka sebesar 29,11% (Hal. 6).",
+    "found": true,
+    "cited_pages": [
+      6
+    ],
+    "sources": [
+      {
+        "rank": 1,
+        "page": 6,
+        "printed_page": 338,
+        "type": "chart",
+        "title": "KOMPOSISI DPK BANK MANDIRI",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.8128,
+        "excerpt": "[Halaman 6 | ANALISIS & PEMBAHASAN MANAJEMEN | Subbab: Simpanan Nasabah | Grafik]\n## KOMPOSISI DPK BANK MANDIRI\n### Simpanan Nasabah\nSimpanan nasabah atau dana pihak ketiga (DPK) Bank Mandiri secara konsolidasian terdiri dari giro dan giro wadiah, tabungan dan tabungan wadiah, serta deposito berjang"
+      },
+      {
+        "rank": 2,
+        "page": 1,
+        "printed_page": 329,
+        "type": "text",
+        "title": "LAPORAN POSISI KEUANGAN",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7586,
+        "excerpt": "[Halaman 1 | ANALISIS & PEMBAHASAN MANAJEMEN | Teks]\n## LAPORAN POSISI KEUANGAN\nLaporan posisi keuangan konsolidasian Bank Mandiri menunjukkan adanya pertumbuhan yang konsisten pada semua indikator kinerja utama dari 2023 hingga 2025. Total aset Bank Mandiri meningkat sebesar 16,59% secara year to d"
+      },
+      {
+        "rank": 3,
+        "page": 4,
+        "printed_page": 333,
+        "type": "chart",
+        "title": "PORSI JENIS KREDIT YANG DIBERIKAN DAN PIUTANG/PEMBIAYAAN SYARIAH",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7347,
+        "excerpt": "[Halaman 4 | ANALISIS & PEMBAHASAN MANAJEMEN | Grafik]\n## PORSI JENIS KREDIT YANG DIBERIKAN DAN PIUTANG/PEMBIAYAAN SYARIAH\n### Analisis & Pembahasan Manajemen\nSelain ketiga jenis kredit dan piutang/pembiayaan tersebut, Bank Mandiri juga menyalurkan kredit modal kerja, program pemerintah, karyawan da"
+      },
+      {
+        "rank": 4,
+        "page": 2,
+        "printed_page": 331,
+        "type": "text",
+        "title": "Tagihan Lainnya – Transaksi Perdagangan",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7278,
+        "excerpt": "[Halaman 2 | ANALISIS & PEMBAHASAN MANAJEMEN | Teks]\n## Tagihan Lainnya – Transaksi Perdagangan\nBank Mandiri membukukan peningkatan tagihan lainnya – transaksi perdagangan secara neto sebesar 7,32% (ytd) dari Rp28,55 triliun pada Desember 2024 menjadi Rp30,64 triliun pada Desember 2025. Peningkatan "
+      },
+      {
+        "rank": 5,
+        "page": 1,
+        "printed_page": 329,
+        "type": "text",
+        "title": "ASET KEUANGAN",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7227,
+        "excerpt": "[Halaman 1 | ANALISIS & PEMBAHASAN MANAJEMEN | Teks]\n## ASET KEUANGAN\nPertumbuhan total aset Bank Mandiri terutama masih didukung oleh total aset keuangan yang mencapai Rp2.723,02 triliun per Desember 2025, meningkat sebesar 17,18% dibanding tahun 2024 sebesar Rp2.323,82 triliun. Sedangkan total ase"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 22848,
+    "id": 4,
+    "expected_page": 6,
+    "missing_checks": [],
+    "page_ok": true,
+    "passed": true
+  },
+  {
+    "question": "Bagaimana alur penganganan nasabah di bank mandiri jika terdapat laporan pengaduan?",
+    "answer": "Alur penanganan pengaduan nasabah di Bank Mandiri adalah sebagai berikut: 1. Menyampaikan pengaduan (Media masa, telepon, email, media sosial, surat cabang). 2. Menerima pengaduan & verifikasi, input pengaduan. 3. Sistem pengaduan (melakukan investigasi, membuat keputusan). 4. Update hasil investigasi. 5. Menginfokan hasil investigasi kepada nasabah. 6. Menerima hasil pengaduan (Hal. 8).",
+    "found": true,
+    "cited_pages": [
+      8
+    ],
+    "sources": [
+      {
+        "rank": 1,
+        "page": 9,
+        "printed_page": 880,
+        "type": "image",
+        "title": "Saluran Pengaduan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7911,
+        "excerpt": "[Halaman 9 | LAPORAN PELAKSANAAN ESG | Gambar]\n## Saluran Pengaduan Nasabah\nUntuk memastikan kemudahan bagi nasabah dalam menyampaikan keluhan, Bank Mandiri menyediakan berbagai saluran pengaduan yang dapat diakses secara lisan maupun tertulis, antara lain: 1. Mandiri Call Layanan 14000 (24 jam mela"
+      },
+      {
+        "rank": 2,
+        "page": 8,
+        "printed_page": 879,
+        "type": "text",
+        "title": "Pelatihan Pegawai dan Penanganan Pengaduan",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7812,
+        "excerpt": "[Halaman 8 | LAPORAN PELAKSANAAN ESG | Teks]\n## Pelatihan Pegawai dan Penanganan Pengaduan\nBank Mandiri secara konsisten menyelenggarakan pelatihan bagi pegawai guna memperkuat kemampuan dalam memberikan pelindungan nasabah, sebagaimana tercantum dalam Laporan Tahunan dan Laporan Keberlanjutan Bank "
+      },
+      {
+        "rank": 3,
+        "page": 8,
+        "printed_page": 879,
+        "type": "infographic",
+        "title": "Penanganan Pengaduan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7777,
+        "excerpt": "[Halaman 8 | LAPORAN PELAKSANAAN ESG | Subbab: Pelatihan Pegawai dan Penanganan Pengaduan | Infografis]\n## Penanganan Pengaduan Nasabah\n1. Menyampaikan pengaduan (Media masa, telepon, email, media sosial, surat cabang).\n2. Menerima pengaduan & verifikasi, input pengaduan.\n3. Sistem pengaduan (melaku"
+      },
+      {
+        "rank": 4,
+        "page": 7,
+        "printed_page": 878,
+        "type": "text",
+        "title": "Pelindungan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.771,
+        "excerpt": "[Halaman 7 | LAPORAN PELAKSANAAN ESG | Teks]\n## Pelindungan Nasabah\nSebagai bagian dari komitmennya dalam menjaga kepercayaan nasabah, Bank Mandiri menerapkan Kebijakan Operasional Bank yang mengatur pelaksanaan fungsi pelindungan nasabah dan dijabarkan lebih lanjut dalam ketentuan internal di setia"
+      },
+      {
+        "rank": 5,
+        "page": 7,
+        "printed_page": 878,
+        "type": "text",
+        "title": "Pelindungan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.749,
+        "excerpt": "[Halaman 7 | LAPORAN PELAKSANAAN ESG | Teks]\n## Pelindungan Nasabah\nMelengkapi hal tersebut, Bank Mandiri juga turut mengatur hak Kreditur untuk:\n1. Memperoleh penjelasan yang cukup tentang karakteristik produk.\n2. Mengakses syarat dan ketentuan produk dana melalui website Bank Mandiri.\n3. Mendapatk"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 4832,
+    "id": 5,
+    "expected_page": 8,
+    "missing_checks": [],
+    "page_ok": true,
+    "passed": true
+  },
+  {
+    "question": "Apa saja saluran pengaduan yang disediakan oleh Bank Mandiri?",
+    "answer": "Bank Mandiri menyediakan berbagai saluran pengaduan yang dapat diakses secara lisan maupun tertulis, antara lain: 1. Mandiri Call Layanan 14000 (24 jam melalui Line). 2. Akun X: mandiricare dan @bankmandiri. 3. WhatsApp MITA: 0811-8414-000. 4. Website: www.bankmandiri.co.id dengan memilih menu “contact us”. 5. Akun Facebook: “Mandiri Care” dan “Bank Mandiri”. 6. Kantor Cabang Bank di seluruh Indonesia. 7. Email: mandiricare@bankmandiri.co.id. 8. Akun Instagram: @bankmandiri. 9. Surat resmi yang ditujukan kepada Bank Mandiri, baik yang diantar langsung, atau dikirim melalui pos (Hal. 9).",
+    "found": true,
+    "cited_pages": [
+      9
+    ],
+    "sources": [
+      {
+        "rank": 1,
+        "page": 9,
+        "printed_page": 880,
+        "type": "image",
+        "title": "Saluran Pengaduan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.825,
+        "excerpt": "[Halaman 9 | LAPORAN PELAKSANAAN ESG | Gambar]\n## Saluran Pengaduan Nasabah\nUntuk memastikan kemudahan bagi nasabah dalam menyampaikan keluhan, Bank Mandiri menyediakan berbagai saluran pengaduan yang dapat diakses secara lisan maupun tertulis, antara lain: 1. Mandiri Call Layanan 14000 (24 jam mela"
+      },
+      {
+        "rank": 2,
+        "page": 8,
+        "printed_page": 879,
+        "type": "text",
+        "title": "Pelatihan Pegawai dan Penanganan Pengaduan",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7632,
+        "excerpt": "[Halaman 8 | LAPORAN PELAKSANAAN ESG | Teks]\n## Pelatihan Pegawai dan Penanganan Pengaduan\nBank Mandiri secara konsisten menyelenggarakan pelatihan bagi pegawai guna memperkuat kemampuan dalam memberikan pelindungan nasabah, sebagaimana tercantum dalam Laporan Tahunan dan Laporan Keberlanjutan Bank "
+      },
+      {
+        "rank": 3,
+        "page": 9,
+        "printed_page": 880,
+        "type": "text",
+        "title": "Whistleblowing System – Letter to CEO (WBS-LTC)",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7504,
+        "excerpt": "[Halaman 9 | LAPORAN PELAKSANAAN ESG | Teks]\n## Whistleblowing System – Letter to CEO (WBS-LTC)\nSelain mekanisme pengaduan yang telah ada, Bank Mandiri juga menyediakan saluran pelaporan Whistleblowing System – Letter to CEO (WBS-LTC) yang dikelola oleh pihak ketiga independen. Sistem ini dirancang "
+      },
+      {
+        "rank": 4,
+        "page": 8,
+        "printed_page": 879,
+        "type": "infographic",
+        "title": "Penanganan Pengaduan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7432,
+        "excerpt": "[Halaman 8 | LAPORAN PELAKSANAAN ESG | Subbab: Pelatihan Pegawai dan Penanganan Pengaduan | Infografis]\n## Penanganan Pengaduan Nasabah\n1. Menyampaikan pengaduan (Media masa, telepon, email, media sosial, surat cabang).\n2. Menerima pengaduan & verifikasi, input pengaduan.\n3. Sistem pengaduan (melaku"
+      },
+      {
+        "rank": 5,
+        "page": 7,
+        "printed_page": 878,
+        "type": "text",
+        "title": "Pelindungan Nasabah",
+        "source": "Laporan_Keuangan_Bank_Mandiri_2025.pdf",
+        "score": 0.7294,
+        "excerpt": "[Halaman 7 | LAPORAN PELAKSANAAN ESG | Teks]\n## Pelindungan Nasabah\nSebagai bagian dari komitmennya dalam menjaga kepercayaan nasabah, Bank Mandiri menerapkan Kebijakan Operasional Bank yang mengatur pelaksanaan fungsi pelindungan nasabah dan dijabarkan lebih lanjut dalam ketentuan internal di setia"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "latency_ms": 5735,
+    "id": 6,
+    "expected_page": 9,
+    "missing_checks": [],
+    "page_ok": true,
+    "passed": true
+  }
+]
