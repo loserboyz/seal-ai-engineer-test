@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>slide_4</title>
+<style>
+  :root { --font: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #20232a; font-family: system-ui, sans-serif; color: #e6e6e6; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 16px; }
+  .toolbar b { margin-right: 8px; }
+  .toolbar button { background: #3a3f4b; color: #fff; border: 1px solid #555; border-radius: 6px;
+                     padding: 6px 12px; cursor: pointer; font-size: 13px; }
+  .toolbar button.on { background: #2f6fde; border-color: #2f6fde; }
+  .stage { padding: 0 16px 16px; }
+  .slide { position: relative; margin: 0 auto; overflow: hidden; container-type: inline-size;
+            aspect-ratio: 2576 / 1438; width: min(100%, calc((100vh - 90px) * 1.79138)); }
+  .slide img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; user-select: none; }
+  .slide img.original { opacity: 0; transition: opacity .2s; }
+  .text-layer { position: absolute; inset: 0; }
+  .line { position: absolute; white-space: nowrap; font-family: var(--font); line-height: 1.2;
+           outline: none; cursor: text; }
+  .line:focus { outline: 2px solid rgba(47,111,222,.8); outline-offset: 2px; }
+  .show-boxes .line { outline: 1px dashed rgba(255,60,60,.9); }
+  .hide-text .text-layer { visibility: hidden; }
+  .compare img.original { opacity: .5; }
+  .use-original img.original { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <b>slide_4</b>
+  <button data-toggle="show-boxes">Kotak teks</button>
+  <button data-toggle="hide-text">Sembunyikan teks HTML</button>
+  <button data-toggle="use-original">Latar asli (lihat double text)</button>
+  <button data-toggle="compare">Bandingkan dgn asli (50%)</button>
+  <button id="download">Unduh HTML hasil edit</button>
+  <span style="opacity:.7">Klik teks pada slide untuk mengedit.</span>
+</div>
+<div class="stage">
+  <div class="slide" id="slide">
+    <img class="bg" src="background.jpg" alt="latar slide tanpa teks">
+    <img class="original" src="original.jpg" alt="slide asli">
+    <div class="text-layer">
+      <!-- paragraf 0 (left) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="0" data-baseline="0.13282" data-target-width="0.51126" style="left:5.280%;top:7.789%;width:51.126%;height:6.885%;font-size:3.505cqw;font-weight:700;color:#155a98;text-align:left">Ekosistem Inovasi Terintegrasi</span>
+      <!-- paragraf 1 (center) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="1" data-baseline="0.40612" data-target-width="0.08191" style="left:29.736%;top:37.969%;width:8.191%;height:2.851%;font-size:1.914cqw;font-weight:600;color:#e0f9fe;text-align:center">Research</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="1" data-baseline="0.44298" data-target-width="0.06172" style="left:30.707%;top:41.586%;width:6.172%;height:3.268%;font-size:1.914cqw;font-weight:600;color:#e0f9fe;text-align:center">Center</span>
+      <!-- paragraf 2 (center) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.43255" data-target-width="0.12384" style="left:43.789%;top:40.473%;width:12.384%;height:3.616%;font-size:1.805cqw;font-weight:600;color:#c3faff;text-align:center">Filosofi Sarang</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.46732" data-target-width="0.05318" style="left:47.321%;top:44.228%;width:5.318%;height:2.921%;font-size:1.805cqw;font-weight:600;color:#c3faff;text-align:center">Lebah</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.50209" data-target-width="0.13742" style="left:43.090%;top:47.983%;width:13.742%;height:2.573%;font-size:1.805cqw;font-weight:600;color:#c3faff;text-align:center">menghubungkan</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.53686" data-target-width="0.19022" style="left:40.606%;top:51.391%;width:19.022%;height:2.782%;font-size:1.805cqw;font-weight:600;color:#c3faff;text-align:center">riset, talenta, teknologi,</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.57163" data-target-width="0.14519" style="left:42.818%;top:54.729%;width:14.519%;height:3.268%;font-size:1.805cqw;font-weight:600;color:#c3faff;text-align:center">dan pasar secara</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.60570" data-target-width="0.08191" style="left:45.885%;top:58.275%;width:8.191%;height:2.782%;font-size:1.805cqw;font-weight:600;color:#c3faff;text-align:center">harmonis.</span>
+      <!-- paragraf 3 (center) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="3" data-baseline="0.40264" data-target-width="0.06755" style="left:62.888%;top:37.483%;width:6.755%;height:3.199%;font-size:1.914cqw;font-weight:600;color:#e1faff;text-align:center">Human</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="3" data-baseline="0.43950" data-target-width="0.08230" style="left:62.189%;top:41.307%;width:8.230%;height:3.199%;font-size:1.914cqw;font-weight:600;color:#e1faff;text-align:center">Resource</span>
+      <!-- paragraf 4 (center) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="4" data-baseline="0.71488" data-target-width="0.11801" style="left:28.067%;top:68.915%;width:11.801%;height:2.921%;font-size:1.859cqw;font-weight:600;color:#e0f8ff;text-align:center">Partner lintas</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="4" data-baseline="0.75243" data-target-width="0.05707" style="left:31.095%;top:72.670%;width:5.707%;height:3.060%;font-size:1.859cqw;font-weight:600;color:#e0f8ff;text-align:center">sektor</span>
+      <!-- paragraf 5 (left) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="5" data-baseline="0.73296" data-target-width="0.07609" style="left:62.500%;top:70.723%;width:7.609%;height:3.060%;font-size:1.887cqw;font-weight:600;color:#dff8ff;text-align:left">Services</span>
+      <!-- paragraf 6 (center) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="6" data-baseline="0.89082" data-target-width="0.60132" style="left:19.876%;top:85.953%;width:60.132%;height:3.964%;font-size:2.158cqw;font-weight:400;color:#12202c;text-align:center">Kolaborasi strategis dengan pemerintah, industri, akademisi,</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="6" data-baseline="0.93533" data-target-width="0.40101" style="left:29.891%;top:90.264%;width:40.101%;height:4.033%;font-size:2.158cqw;font-weight:400;color:#12202c;text-align:center">dan startup untuk inovasi berkelanjutan.</span>
+    </div>
+  </div>
+</div>
+<script>
+// ---------- penyesuaian lebar & garis dasar setelah font termuat ----------
+const slide = document.getElementById("slide");
+const canvas = document.createElement("canvas").getContext("2d");
+
+function fit() {
+  const W = slide.clientWidth, H = slide.clientHeight;
+  for (const el of slide.querySelectorAll(".line")) {
+    const cs = getComputedStyle(el);
+    const fontPx = parseFloat(cs.fontSize);
+    // 1) lebar: atur letter-spacing agar teks selebar kotak OCR (lewati baris yang sudah diedit)
+    if (!el.dataset.edited) {
+      el.style.letterSpacing = "0px";
+      el.style.width = "auto";
+      const natural = el.getBoundingClientRect().width;
+      const target = parseFloat(el.dataset.targetWidth) * W;
+      const n = Math.max(el.textContent.length - 1, 1);
+      let ls = (target - natural) / n;
+      ls = Math.max(-0.12 * fontPx, Math.min(0.12 * fontPx, ls));
+      el.style.letterSpacing = ls.toFixed(2) + "px";
+      el.style.width = (parseFloat(el.dataset.targetWidth) * 100).toFixed(3) + "%";
+    }
+    // 2) garis dasar: hitung posisi baseline di dalam kotak baris lalu geser top
+    canvas.font = `${cs.fontWeight} ${fontPx}px ${cs.fontFamily}`;
+    const m = canvas.measureText("Hg");
+    const asc = m.fontBoundingBoxAscent ?? fontPx * 0.9;
+    const desc = m.fontBoundingBoxDescent ?? fontPx * 0.25;
+    const lineH = fontPx * 1.2;
+    const baselineInBox = (lineH - (asc + desc)) / 2 + asc;
+    const top = parseFloat(el.dataset.baseline) * H - baselineInBox;
+    el.style.top = (top / H * 100).toFixed(3) + "%";
+    el.style.height = (lineH / H * 100).toFixed(3) + "%";
+  }
+}
+document.fonts.ready.then(fit);
+new ResizeObserver(fit).observe(slide);
+slide.addEventListener("input", e => {
+  const el = e.target.closest(".line");
+  if (el) { el.dataset.edited = "1"; el.style.width = "auto"; }
+});
+
+// ---------- tombol toolbar ----------
+for (const btn of document.querySelectorAll("[data-toggle]")) {
+  btn.addEventListener("click", () => {
+    slide.classList.toggle(btn.dataset.toggle);
+    btn.classList.toggle("on");
+  });
+}
+document.getElementById("download").addEventListener("click", () => {
+  const blob = new Blob(["<!DOCTYPE html>\n" + document.documentElement.outerHTML], {type: "text/html"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "slide_edited.html";
+  a.click();
+});
+</script>
+</body>
+</html>

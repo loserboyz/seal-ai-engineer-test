@@ -1,0 +1,898 @@
+{
+  "image": "slide_3.jpg",
+  "width": 2576,
+  "height": 1438,
+  "duration_seconds": 15.2,
+  "lines": [
+    {
+      "id": 0,
+      "text": "spis",
+      "box": [
+        2171,
+        73,
+        2457,
+        210
+      ],
+      "conf": 0.587,
+      "source": "rapidocr",
+      "style": {
+        "color": "#1780d3",
+        "background": "#f3f6fb",
+        "contrast": 3.83,
+        "font_size_px": 143.1,
+        "stroke_ratio": 0.12,
+        "ink_top": 73,
+        "baseline": 176,
+        "word_strokes": null
+      },
+      "para": -1,
+      "role": "logo",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 1,
+      "text": "Portofolio Layanan Utama",
+      "box": [
+        139,
+        113,
+        1305,
+        218
+      ],
+      "conf": 0.904,
+      "source": "tesseract",
+      "style": {
+        "color": "#135a97",
+        "background": "#fcfdff",
+        "contrast": 7.03,
+        "font_size_px": 98.6,
+        "stroke_ratio": 0.18,
+        "ink_top": 123,
+        "baseline": 194,
+        "word_strokes": [
+          0.18,
+          0.18,
+          0.18
+        ]
+      },
+      "para": 0,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Portofolio Layanan Utama",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "profile imoge studle",
+      "box": [
+        2327,
+        185,
+        2484,
+        210
+      ],
+      "conf": 0.81,
+      "source": "merged",
+      "style": {
+        "color": "#7fa4ad",
+        "background": "#f2f7fa",
+        "contrast": 2.49,
+        "font_size_px": 16.7,
+        "stroke_ratio": 0.333,
+        "ink_top": 190,
+        "baseline": 202,
+        "word_strokes": [
+          0.333,
+          0.333,
+          0.333
+        ]
+      },
+      "para": -1,
+      "role": "logo",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 3,
+      "text": "Talent Development",
+      "box": [
+        270,
+        349,
+        813,
+        409
+      ],
+      "conf": 0.885,
+      "source": "tesseract",
+      "style": {
+        "color": "#edfdff",
+        "background": "#013361",
+        "contrast": 12.2,
+        "font_size_px": 62.5,
+        "stroke_ratio": 0.178,
+        "ink_top": 354,
+        "baseline": 399,
+        "word_strokes": [
+          0.178,
+          0.178
+        ]
+      },
+      "para": 1,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Talent Development",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Cyber Security",
+      "box": [
+        1090,
+        350,
+        1484,
+        412
+      ],
+      "conf": 0.861,
+      "source": "tesseract",
+      "style": {
+        "color": "#edfdfe",
+        "background": "#013360",
+        "contrast": 12.22,
+        "font_size_px": 65.3,
+        "stroke_ratio": 0.17,
+        "ink_top": 352,
+        "baseline": 399,
+        "word_strokes": [
+          0.17,
+          0.17
+        ]
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Cyber Security",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Cloud Computing",
+      "box": [
+        1801,
+        345,
+        2270,
+        412
+      ],
+      "conf": 0.831,
+      "source": "tesseract",
+      "style": {
+        "color": "#edfdfe",
+        "background": "#01345f",
+        "contrast": 12.11,
+        "font_size_px": 65.3,
+        "stroke_ratio": 0.17,
+        "ink_top": 352,
+        "baseline": 399,
+        "word_strokes": [
+          0.17,
+          0.17
+        ]
+      },
+      "para": 3,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Cloud Computing",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Voluhed",
+      "box": [
+        56,
+        540,
+        158,
+        582
+      ],
+      "conf": 0.712,
+      "source": "rapidocr",
+      "style": {
+        "color": "#e1e7e9",
+        "background": "#fafdfe",
+        "contrast": 1.22,
+        "font_size_px": 25.0,
+        "stroke_ratio": 0.156,
+        "ink_top": 549,
+        "baseline": 567,
+        "word_strokes": null
+      },
+      "para": -1,
+      "role": "decorative",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 7,
+      "text": "9283",
+      "box": [
+        55,
+        573,
+        140,
+        618
+      ],
+      "conf": 0.674,
+      "source": "rapidocr",
+      "style": {
+        "color": "#dde3e5",
+        "background": "#fdfdfe",
+        "contrast": 1.28,
+        "font_size_px": 36.1,
+        "stroke_ratio": 0.154,
+        "ink_top": 580,
+        "baseline": 606,
+        "word_strokes": null
+      },
+      "para": -1,
+      "role": "decorative",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 8,
+      "text": "Data",
+      "box": [
+        54,
+        662,
+        119,
+        700
+      ],
+      "conf": 0.724,
+      "source": "tesseract",
+      "style": {
+        "color": "#dee3e4",
+        "background": "#fcfdff",
+        "contrast": 1.27,
+        "font_size_px": 29.2,
+        "stroke_ratio": 0.19,
+        "ink_top": 669,
+        "baseline": 690,
+        "word_strokes": null
+      },
+      "para": -1,
+      "role": "decorative",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 9,
+      "text": "Data",
+      "box": [
+        58,
+        783,
+        117,
+        812
+      ],
+      "conf": 0.778,
+      "source": "tesseract",
+      "style": {
+        "color": "#dde2e3",
+        "background": "#fcfdff",
+        "contrast": 1.28,
+        "font_size_px": 27.8,
+        "stroke_ratio": 0.2,
+        "ink_top": 786,
+        "baseline": 806,
+        "word_strokes": null
+      },
+      "para": -1,
+      "role": "decorative",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 10,
+      "text": "Program SEAL,",
+      "box": [
+        357,
+        874,
+        720,
+        929
+      ],
+      "conf": 0.813,
+      "source": "tesseract",
+      "style": {
+        "color": "#0f171f",
+        "background": "#fefffe",
+        "contrast": 18.02,
+        "font_size_px": 58.3,
+        "stroke_ratio": 0.143,
+        "ink_top": 878,
+        "baseline": 920,
+        "word_strokes": [
+          0.143,
+          0.143
+        ]
+      },
+      "para": 4,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Program SEAL,",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Penetration Testing,",
+      "box": [
+        1039,
+        866,
+        1533,
+        934
+      ],
+      "conf": 0.897,
+      "source": "tesseract",
+      "style": {
+        "color": "#0f181f",
+        "background": "#ffffff",
+        "contrast": 17.94,
+        "font_size_px": 55.6,
+        "stroke_ratio": 0.15,
+        "ink_top": 880,
+        "baseline": 920,
+        "word_strokes": [
+          0.15,
+          0.15
+        ]
+      },
+      "para": 5,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Penetration Testing,",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Solusi end-to-end",
+      "box": [
+        1818,
+        878,
+        2256,
+        921
+      ],
+      "conf": 0.906,
+      "source": "tesseract",
+      "style": {
+        "color": "#0f181e",
+        "background": "#fcfdfc",
+        "contrast": 17.61,
+        "font_size_px": 59.7,
+        "stroke_ratio": 0.13,
+        "ink_top": 877,
+        "baseline": 920,
+        "word_strokes": [
+          0.13,
+          0.13
+        ]
+      },
+      "para": 6,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Solusi end-to-end",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Talenesia, dan Magang",
+      "box": [
+        257,
+        938,
+        822,
+        999
+      ],
+      "conf": 0.904,
+      "source": "tesseract",
+      "style": {
+        "color": "#101921",
+        "background": "#fefefd",
+        "contrast": 17.59,
+        "font_size_px": 59.7,
+        "stroke_ratio": 0.14,
+        "ink_top": 944,
+        "baseline": 987,
+        "word_strokes": [
+          0.14,
+          0.14,
+          0.14
+        ]
+      },
+      "para": 4,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Talenesia, dan Magang",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Security Operation",
+      "box": [
+        1057,
+        941,
+        1520,
+        997
+      ],
+      "conf": 0.902,
+      "source": "tesseract",
+      "style": {
+        "color": "#0f191f",
+        "background": "#fefefe",
+        "contrast": 17.66,
+        "font_size_px": 58.3,
+        "stroke_ratio": 0.143,
+        "ink_top": 945,
+        "baseline": 987,
+        "word_strokes": [
+          0.133,
+          0.143
+        ]
+      },
+      "para": 5,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Security Operation",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "transformasi digital",
+      "box": [
+        1797,
+        939,
+        2274,
+        995
+      ],
+      "conf": 0.86,
+      "source": "tesseract",
+      "style": {
+        "color": "#101920",
+        "background": "#fefefe",
+        "contrast": 17.62,
+        "font_size_px": 59.7,
+        "stroke_ratio": 0.14,
+        "ink_top": 944,
+        "baseline": 987,
+        "word_strokes": [
+          0.14,
+          0.14
+        ]
+      },
+      "para": 6,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "transformasi digital",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "User",
+      "box": [
+        62,
+        975,
+        118,
+        1000
+      ],
+      "conf": 0.784,
+      "source": "rapidocr",
+      "style": {
+        "color": "#dde3e3",
+        "background": "#fbfcfe",
+        "contrast": 1.27,
+        "font_size_px": 27.8,
+        "stroke_ratio": 0.2,
+        "ink_top": 976,
+        "baseline": 996,
+        "word_strokes": null
+      },
+      "para": -1,
+      "role": "decorative",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 17,
+      "text": "Center, dan Digital",
+      "box": [
+        1062,
+        1006,
+        1516,
+        1064
+      ],
+      "conf": 0.897,
+      "source": "tesseract",
+      "style": {
+        "color": "#0f1820",
+        "background": "#fefffd",
+        "contrast": 17.87,
+        "font_size_px": 61.1,
+        "stroke_ratio": 0.136,
+        "ink_top": 1009,
+        "baseline": 1053,
+        "word_strokes": [
+          0.127,
+          0.136,
+          0.136
+        ]
+      },
+      "para": 5,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Center, dan Digital",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Hub Kemnaker untuk",
+      "box": [
+        285,
+        1010,
+        798,
+        1057
+      ],
+      "conf": 0.923,
+      "source": "tesseract",
+      "style": {
+        "color": "#0f1920",
+        "background": "#fcfdfc",
+        "contrast": 17.44,
+        "font_size_px": 59.7,
+        "stroke_ratio": 0.14,
+        "ink_top": 1010,
+        "baseline": 1053,
+        "word_strokes": [
+          0.14,
+          0.14,
+          0.14
+        ]
+      },
+      "para": 4,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Hub Kemnaker untuk",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "untuk berbagai",
+      "box": [
+        1850,
+        1006,
+        2226,
+        1064
+      ],
+      "conf": 0.804,
+      "source": "tesseract",
+      "style": {
+        "color": "#101820",
+        "background": "#fefffe",
+        "contrast": 17.85,
+        "font_size_px": 59.7,
+        "stroke_ratio": 0.14,
+        "ink_top": 1010,
+        "baseline": 1053,
+        "word_strokes": [
+          0.14,
+          0.14
+        ]
+      },
+      "para": 6,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "untuk berbagai",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Forensics.",
+      "box": [
+        1162,
+        1073,
+        1411,
+        1127
+      ],
+      "conf": 0.83,
+      "source": "tesseract",
+      "style": {
+        "color": "#10191e",
+        "background": "#fefffd",
+        "contrast": 17.75,
+        "font_size_px": 59.7,
+        "stroke_ratio": 0.14,
+        "ink_top": 1077,
+        "baseline": 1120,
+        "word_strokes": null
+      },
+      "para": 5,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Forensics.",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "pengembangan",
+      "box": [
+        349,
+        1075,
+        732,
+        1132
+      ],
+      "conf": 0.901,
+      "source": "tesseract",
+      "style": {
+        "color": "#101920",
+        "background": "#fefffd",
+        "contrast": 17.71,
+        "font_size_px": 59.7,
+        "stroke_ratio": 0.14,
+        "ink_top": 1077,
+        "baseline": 1120,
+        "word_strokes": null
+      },
+      "para": 4,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "pengembangan",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "sektor industri.",
+      "box": [
+        1854,
+        1077,
+        2218,
+        1122
+      ],
+      "conf": 0.903,
+      "source": "tesseract",
+      "style": {
+        "color": "#10181f",
+        "background": "#fefffe",
+        "contrast": 17.87,
+        "font_size_px": 58.3,
+        "stroke_ratio": 0.143,
+        "ink_top": 1078,
+        "baseline": 1120,
+        "word_strokes": [
+          0.133,
+          0.143
+        ]
+      },
+      "para": 6,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "sektor industri.",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "digital.",
+      "box": [
+        456,
+        1140,
+        626,
+        1200
+      ],
+      "conf": 0.838,
+      "source": "tesseract",
+      "style": {
+        "color": "#111a20",
+        "background": "#ffffff",
+        "contrast": 17.61,
+        "font_size_px": 58.3,
+        "stroke_ratio": 0.143,
+        "ink_top": 1144,
+        "baseline": 1186,
+        "word_strokes": null
+      },
+      "para": 4,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "digital.",
+          "weight": 400
+        }
+      ]
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "line_ids": [
+        1
+      ],
+      "box": [
+        139,
+        113,
+        1305,
+        218
+      ],
+      "align": "left",
+      "font_size_px": 98.6,
+      "font_weight": 600,
+      "color": "#135a97",
+      "line_pitch_px": 118.3
+    },
+    {
+      "id": 1,
+      "line_ids": [
+        3
+      ],
+      "box": [
+        270,
+        349,
+        813,
+        409
+      ],
+      "align": "left",
+      "font_size_px": 62.5,
+      "font_weight": 600,
+      "color": "#edfdff",
+      "line_pitch_px": 75.0
+    },
+    {
+      "id": 2,
+      "line_ids": [
+        4
+      ],
+      "box": [
+        1090,
+        350,
+        1484,
+        412
+      ],
+      "align": "left",
+      "font_size_px": 65.3,
+      "font_weight": 600,
+      "color": "#edfdfe",
+      "line_pitch_px": 78.4
+    },
+    {
+      "id": 3,
+      "line_ids": [
+        5
+      ],
+      "box": [
+        1801,
+        345,
+        2270,
+        412
+      ],
+      "align": "left",
+      "font_size_px": 65.3,
+      "font_weight": 600,
+      "color": "#edfdfe",
+      "line_pitch_px": 78.4
+    },
+    {
+      "id": 4,
+      "line_ids": [
+        10,
+        13,
+        18,
+        21,
+        23
+      ],
+      "box": [
+        257,
+        874,
+        822,
+        1200
+      ],
+      "align": "center",
+      "font_size_px": 59.7,
+      "font_weight": 400,
+      "color": "#101920",
+      "line_pitch_px": 66.5
+    },
+    {
+      "id": 5,
+      "line_ids": [
+        11,
+        14,
+        17,
+        20
+      ],
+      "box": [
+        1039,
+        866,
+        1533,
+        1127
+      ],
+      "align": "center",
+      "font_size_px": 59.0,
+      "font_weight": 400,
+      "color": "#0f181f",
+      "line_pitch_px": 67.0
+    },
+    {
+      "id": 6,
+      "line_ids": [
+        12,
+        15,
+        19,
+        22
+      ],
+      "box": [
+        1797,
+        878,
+        2274,
+        1122
+      ],
+      "align": "center",
+      "font_size_px": 59.7,
+      "font_weight": 400,
+      "color": "#101820",
+      "line_pitch_px": 67.0
+    }
+  ]
+}

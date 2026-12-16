@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>slide_1</title>
+<style>
+  :root { --font: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #20232a; font-family: system-ui, sans-serif; color: #e6e6e6; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 16px; }
+  .toolbar b { margin-right: 8px; }
+  .toolbar button { background: #3a3f4b; color: #fff; border: 1px solid #555; border-radius: 6px;
+                     padding: 6px 12px; cursor: pointer; font-size: 13px; }
+  .toolbar button.on { background: #2f6fde; border-color: #2f6fde; }
+  .stage { padding: 0 16px 16px; }
+  .slide { position: relative; margin: 0 auto; overflow: hidden; container-type: inline-size;
+            aspect-ratio: 2576 / 1438; width: min(100%, calc((100vh - 90px) * 1.79138)); }
+  .slide img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; user-select: none; }
+  .slide img.original { opacity: 0; transition: opacity .2s; }
+  .text-layer { position: absolute; inset: 0; }
+  .line { position: absolute; white-space: nowrap; font-family: var(--font); line-height: 1.2;
+           outline: none; cursor: text; }
+  .line:focus { outline: 2px solid rgba(47,111,222,.8); outline-offset: 2px; }
+  .show-boxes .line { outline: 1px dashed rgba(255,60,60,.9); }
+  .hide-text .text-layer { visibility: hidden; }
+  .compare img.original { opacity: .5; }
+  .use-original img.original { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <b>slide_1</b>
+  <button data-toggle="show-boxes">Kotak teks</button>
+  <button data-toggle="hide-text">Sembunyikan teks HTML</button>
+  <button data-toggle="use-original">Latar asli (lihat double text)</button>
+  <button data-toggle="compare">Bandingkan dgn asli (50%)</button>
+  <button id="download">Unduh HTML hasil edit</button>
+  <span style="opacity:.7">Klik teks pada slide untuk mengedit.</span>
+</div>
+<div class="stage">
+  <div class="slide" id="slide">
+    <img class="bg" src="background.jpg" alt="latar slide tanpa teks">
+    <img class="original" src="original.jpg" alt="slide asli">
+    <div class="text-layer">
+      <!-- paragraf 0 (left) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="0" data-baseline="0.10083" data-target-width="0.21390" style="left:5.474%;top:6.815%;width:21.390%;height:4.103%;font-size:2.158cqw;font-weight:600;color:#276fb2;text-align:left">Profile Image Studio</span>
+      <!-- paragraf 1 (left) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="1" data-baseline="0.40542" data-target-width="0.43401" style="left:4.852%;top:29.764%;width:43.401%;height:14.534%;font-size:6.200cqw;font-weight:600;color:#0378d8;text-align:left">Profile Image</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="1" data-baseline="0.53060" data-target-width="0.20186" style="left:5.241%;top:44.019%;width:20.186%;height:9.944%;font-size:6.200cqw;font-weight:600;color:#0378d8;text-align:left">Studio</span>
+      <!-- paragraf 2 (left) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.61057" data-target-width="0.39014" style="left:5.474%;top:57.510%;width:39.014%;height:4.242%;font-size:2.453cqw;font-weight:400;color:#e8fcff;text-align:left">Mari Memungkinkan Transformasi</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.66134" data-target-width="0.25078" style="left:5.551%;top:62.448%;width:25.078%;height:4.659%;font-size:2.453cqw;font-weight:400;color:#e8fcff;text-align:left">Digital Bersama Kami</span>
+    </div>
+  </div>
+</div>
+<script>
+// ---------- penyesuaian lebar & garis dasar setelah font termuat ----------
+const slide = document.getElementById("slide");
+const canvas = document.createElement("canvas").getContext("2d");
+
+function fit() {
+  const W = slide.clientWidth, H = slide.clientHeight;
+  for (const el of slide.querySelectorAll(".line")) {
+    const cs = getComputedStyle(el);
+    const fontPx = parseFloat(cs.fontSize);
+    // 1) lebar: atur letter-spacing agar teks selebar kotak OCR (lewati baris yang sudah diedit)
+    if (!el.dataset.edited) {
+      el.style.letterSpacing = "0px";
+      el.style.width = "auto";
+      const natural = el.getBoundingClientRect().width;
+      const target = parseFloat(el.dataset.targetWidth) * W;
+      const n = Math.max(el.textContent.length - 1, 1);
+      let ls = (target - natural) / n;
+      ls = Math.max(-0.12 * fontPx, Math.min(0.12 * fontPx, ls));
+      el.style.letterSpacing = ls.toFixed(2) + "px";
+      el.style.width = (parseFloat(el.dataset.targetWidth) * 100).toFixed(3) + "%";
+    }
+    // 2) garis dasar: hitung posisi baseline di dalam kotak baris lalu geser top
+    canvas.font = `${cs.fontWeight} ${fontPx}px ${cs.fontFamily}`;
+    const m = canvas.measureText("Hg");
+    const asc = m.fontBoundingBoxAscent ?? fontPx * 0.9;
+    const desc = m.fontBoundingBoxDescent ?? fontPx * 0.25;
+    const lineH = fontPx * 1.2;
+    const baselineInBox = (lineH - (asc + desc)) / 2 + asc;
+    const top = parseFloat(el.dataset.baseline) * H - baselineInBox;
+    el.style.top = (top / H * 100).toFixed(3) + "%";
+    el.style.height = (lineH / H * 100).toFixed(3) + "%";
+  }
+}
+document.fonts.ready.then(fit);
+new ResizeObserver(fit).observe(slide);
+slide.addEventListener("input", e => {
+  const el = e.target.closest(".line");
+  if (el) { el.dataset.edited = "1"; el.style.width = "auto"; }
+});
+
+// ---------- tombol toolbar ----------
+for (const btn of document.querySelectorAll("[data-toggle]")) {
+  btn.addEventListener("click", () => {
+    slide.classList.toggle(btn.dataset.toggle);
+    btn.classList.toggle("on");
+  });
+}
+document.getElementById("download").addEventListener("click", () => {
+  const blob = new Blob(["<!DOCTYPE html>\n" + document.documentElement.outerHTML], {type: "text/html"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "slide_edited.html";
+  a.click();
+});
+</script>
+</body>
+</html>

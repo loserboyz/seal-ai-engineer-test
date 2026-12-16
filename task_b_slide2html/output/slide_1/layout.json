@@ -1,0 +1,289 @@
+{
+  "image": "slide_1.jpg",
+  "width": 2576,
+  "height": 1438,
+  "duration_seconds": 9.2,
+  "lines": [
+    {
+      "id": 0,
+      "text": "Grpis",
+      "box": [
+        2202,
+        36,
+        2477,
+        207
+      ],
+      "conf": 0.629,
+      "source": "rapidocr",
+      "style": {
+        "color": "#117bd0",
+        "background": "#a4dafd",
+        "contrast": 2.94,
+        "font_size_px": 138.9,
+        "stroke_ratio": 0.104,
+        "ink_top": 69,
+        "baseline": 169,
+        "word_strokes": null
+      },
+      "para": -1,
+      "role": "logo",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 1,
+      "text": "Profile Image Studio",
+      "box": [
+        141,
+        98,
+        692,
+        157
+      ],
+      "conf": 0.888,
+      "source": "tesseract",
+      "style": {
+        "color": "#276fb2",
+        "background": "#012e55",
+        "contrast": 2.63,
+        "font_size_px": 55.6,
+        "stroke_ratio": 0.16,
+        "ink_top": 105,
+        "baseline": 145,
+        "word_strokes": [
+          0.16,
+          0.16,
+          0.18
+        ]
+      },
+      "para": 0,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Profile Image Studio",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "profle tmoge studio",
+      "box": [
+        2364,
+        171,
+        2501,
+        188
+      ],
+      "conf": 0.819,
+      "source": "merged",
+      "style": {
+        "color": "#5698b9",
+        "background": "#aaddf9",
+        "contrast": 2.19,
+        "font_size_px": 16.7,
+        "stroke_ratio": 0.233,
+        "ink_top": 172,
+        "baseline": 184,
+        "word_strokes": [
+          0.233,
+          0.233,
+          0.233
+        ]
+      },
+      "para": -1,
+      "role": "logo",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 3,
+      "text": "Profile Image",
+      "box": [
+        125,
+        428,
+        1243,
+        637
+      ],
+      "conf": 0.891,
+      "source": "rapidocr",
+      "style": {
+        "color": "#0378d7",
+        "background": "#01335c",
+        "contrast": 2.87,
+        "font_size_px": 159.7,
+        "stroke_ratio": 0.177,
+        "ink_top": 468,
+        "baseline": 583,
+        "word_strokes": [
+          0.174,
+          0.188
+        ]
+      },
+      "para": 1,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Profile Image",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Studio",
+      "box": [
+        135,
+        633,
+        655,
+        776
+      ],
+      "conf": 0.841,
+      "source": "tesseract",
+      "style": {
+        "color": "#0378d8",
+        "background": "#012e55",
+        "contrast": 3.07,
+        "font_size_px": 159.7,
+        "stroke_ratio": 0.177,
+        "ink_top": 648,
+        "baseline": 763,
+        "word_strokes": null
+      },
+      "para": 1,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Studio",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Mari Memungkinkan Transformasi",
+      "box": [
+        141,
+        827,
+        1146,
+        888
+      ],
+      "conf": 0.924,
+      "source": "tesseract",
+      "style": {
+        "color": "#e8fcff",
+        "background": "#012e56",
+        "contrast": 12.97,
+        "font_size_px": 63.9,
+        "stroke_ratio": 0.139,
+        "ink_top": 832,
+        "baseline": 878,
+        "word_strokes": [
+          0.174,
+          0.139,
+          0.139
+        ]
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Mari Memungkinkan Transformasi",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Digital Bersama Kami",
+      "box": [
+        143,
+        898,
+        789,
+        965
+      ],
+      "conf": 0.851,
+      "source": "tesseract",
+      "style": {
+        "color": "#e8fcff",
+        "background": "#012e55",
+        "contrast": 13.0,
+        "font_size_px": 62.5,
+        "stroke_ratio": 0.142,
+        "ink_top": 906,
+        "baseline": 951,
+        "word_strokes": [
+          0.142,
+          0.142,
+          0.16
+        ]
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Digital Bersama Kami",
+          "weight": 400
+        }
+      ]
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "line_ids": [
+        1
+      ],
+      "box": [
+        141,
+        98,
+        692,
+        157
+      ],
+      "align": "left",
+      "font_size_px": 55.6,
+      "font_weight": 600,
+      "color": "#276fb2",
+      "line_pitch_px": 66.7
+    },
+    {
+      "id": 1,
+      "line_ids": [
+        3,
+        4
+      ],
+      "box": [
+        125,
+        428,
+        1243,
+        776
+      ],
+      "align": "left",
+      "font_size_px": 159.7,
+      "font_weight": 600,
+      "color": "#0378d8",
+      "line_pitch_px": 180.0
+    },
+    {
+      "id": 2,
+      "line_ids": [
+        5,
+        6
+      ],
+      "box": [
+        141,
+        827,
+        1146,
+        965
+      ],
+      "align": "left",
+      "font_size_px": 63.2,
+      "font_weight": 400,
+      "color": "#e8fcff",
+      "line_pitch_px": 73.0
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "image": "slide_5.jpg",
+  "width": 2576,
+  "height": 1438,
+  "duration_seconds": 10.2,
+  "lines": [
+    {
+      "id": 0,
+      "text": "fpis",
+      "box": [
+        2177,
+        53,
+        2452,
+        212
+      ],
+      "conf": 0.677,
+      "source": "rapidocr",
+      "style": {
+        "color": "#1e81cf",
+        "background": "#ffffff",
+        "contrast": 4.12,
+        "font_size_px": 134.7,
+        "stroke_ratio": 0.119,
+        "ink_top": 78,
+        "baseline": 175,
+        "word_strokes": null
+      },
+      "para": -1,
+      "role": "logo",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 1,
+      "text": "Jangkauan Pasar dan Kontak",
+      "box": [
+        121,
+        121,
+        1618,
+        224
+      ],
+      "conf": 0.893,
+      "source": "tesseract",
+      "style": {
+        "color": "#12629f",
+        "background": "#ffffff",
+        "contrast": 6.42,
+        "font_size_px": 101.4,
+        "stroke_ratio": 0.192,
+        "ink_top": 131,
+        "baseline": 204,
+        "word_strokes": [
+          0.192,
+          0.192,
+          0.192,
+          0.192
+        ]
+      },
+      "para": 0,
+      "role": "text",
+      "font_weight": 700,
+      "runs": [
+        {
+          "text": "Jangkauan Pasar dan Kontak",
+          "weight": 700
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "profite imoge studio",
+      "box": [
+        2335,
+        184,
+        2484,
+        206
+      ],
+      "conf": 0.874,
+      "source": "merged",
+      "style": {
+        "color": "#89a7af",
+        "background": "#fbfbf8",
+        "contrast": 2.47,
+        "font_size_px": 16.7,
+        "stroke_ratio": 0.333,
+        "ink_top": 187,
+        "baseline": 199,
+        "word_strokes": [
+          0.333,
+          0.333,
+          0.333
+        ]
+      },
+      "para": -1,
+      "role": "logo",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 3,
+      "text": "Lokasi: Jl. Akordeon, Perum.",
+      "box": [
+        1610,
+        546,
+        2324,
+        600
+      ],
+      "conf": 0.892,
+      "source": "merged",
+      "style": {
+        "color": "#040609",
+        "background": "#e7f1fa",
+        "contrast": 17.74,
+        "font_size_px": 61.1,
+        "stroke_ratio": 0.136,
+        "ink_top": 550,
+        "baseline": 594,
+        "word_strokes": [
+          0.182,
+          0.136,
+          0.136,
+          0.136
+        ]
+      },
+      "para": 1,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Lokasi:",
+          "weight": 600
+        },
+        {
+          "text": " Jl. Akordeon, Perum.",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Bumi Tunggulwulung Indah G/8,",
+      "box": [
+        1609,
+        617,
+        2414,
+        675
+      ],
+      "conf": 0.871,
+      "source": "tesseract",
+      "style": {
+        "color": "#05070a",
+        "background": "#e9f2fa",
+        "contrast": 17.81,
+        "font_size_px": 61.1,
+        "stroke_ratio": 0.136,
+        "ink_top": 620,
+        "baseline": 664,
+        "word_strokes": [
+          0.136,
+          0.136,
+          0.136,
+          0.127
+        ]
+      },
+      "para": 1,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Bumi Tunggulwulung Indah G/8,",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Malang, Jawa Timur 65143.",
+      "box": [
+        1610,
+        688,
+        2289,
+        747
+      ],
+      "conf": 0.893,
+      "source": "tesseract",
+      "style": {
+        "color": "#05070a",
+        "background": "#e6f1fa",
+        "contrast": 17.6,
+        "font_size_px": 59.7,
+        "stroke_ratio": 0.14,
+        "ink_top": 691,
+        "baseline": 734,
+        "word_strokes": [
+          0.14,
+          0.13,
+          0.14,
+          0.13
+        ]
+      },
+      "para": 1,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Malang, Jawa Timur 65143.",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Melayani pasar",
+      "box": [
+        418,
+        703,
+        831,
+        760
+      ],
+      "conf": 0.872,
+      "source": "tesseract",
+      "style": {
+        "color": "#0d283d",
+        "background": "#fbfcfb",
+        "contrast": 14.71,
+        "font_size_px": 61.1,
+        "stroke_ratio": 0.182,
+        "ink_top": 705,
+        "baseline": 749,
+        "word_strokes": [
+          0.182,
+          0.182
+        ]
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Melayani pasar",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "industri, pemerintah,",
+      "box": [
+        336,
+        768,
+        907,
+        825
+      ],
+      "conf": 0.88,
+      "source": "tesseract",
+      "style": {
+        "color": "#0f273b",
+        "background": "#fdfefd",
+        "contrast": 15.12,
+        "font_size_px": 59.7,
+        "stroke_ratio": 0.186,
+        "ink_top": 772,
+        "baseline": 815,
+        "word_strokes": [
+          0.186,
+          0.186
+        ]
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "industri, pemerintah,",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "dan pasar",
+      "box": [
+        488,
+        832,
+        763,
+        892
+      ],
+      "conf": 0.874,
+      "source": "tesseract",
+      "style": {
+        "color": "#0e2839",
+        "background": "#fcfdfb",
+        "contrast": 14.9,
+        "font_size_px": 62.5,
+        "stroke_ratio": 0.178,
+        "ink_top": 833,
+        "baseline": 878,
+        "word_strokes": [
+          0.178,
+          0.178
+        ]
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "dan pasar",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "internasional",
+      "box": [
+        448,
+        899,
+        805,
+        946
+      ],
+      "conf": 0.882,
+      "source": "tesseract",
+      "style": {
+        "color": "#0f283a",
+        "background": "#fcfefc",
+        "contrast": 14.96,
+        "font_size_px": 59.7,
+        "stroke_ratio": 0.186,
+        "ink_top": 899,
+        "baseline": 942,
+        "word_strokes": null
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "internasional",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "global.",
+      "box": [
+        527,
+        953,
+        721,
+        1025
+      ],
+      "conf": 0.818,
+      "source": "tesseract",
+      "style": {
+        "color": "#10273a",
+        "background": "#fefffe",
+        "contrast": 15.25,
+        "font_size_px": 62.5,
+        "stroke_ratio": 0.178,
+        "ink_top": 962,
+        "baseline": 1007,
+        "word_strokes": null
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "global.",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Website:",
+      "box": [
+        1611,
+        955,
+        1839,
+        1004
+      ],
+      "conf": 0.867,
+      "source": "tesseract",
+      "style": {
+        "color": "#040404",
+        "background": "#ffffff",
+        "contrast": 20.5,
+        "font_size_px": 59.7,
+        "stroke_ratio": 0.186,
+        "ink_top": 957,
+        "baseline": 1000,
+        "word_strokes": null
+      },
+      "para": 3,
+      "role": "text",
+      "font_weight": 700,
+      "runs": [
+        {
+          "text": "Website:",
+          "weight": 700
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "profileimage.studio",
+      "box": [
+        1611,
+        1023,
+        2105,
+        1082
+      ],
+      "conf": 0.915,
+      "source": "tesseract",
+      "style": {
+        "color": "#060709",
+        "background": "#fefefe",
+        "contrast": 19.98,
+        "font_size_px": 61.1,
+        "stroke_ratio": 0.136,
+        "ink_top": 1026,
+        "baseline": 1070,
+        "word_strokes": null
+      },
+      "para": 3,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "profileimage.studio",
+          "weight": 400
+        }
+      ]
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "line_ids": [
+        1
+      ],
+      "box": [
+        121,
+        121,
+        1618,
+        224
+      ],
+      "align": "left",
+      "font_size_px": 101.4,
+      "font_weight": 700,
+      "color": "#12629f",
+      "line_pitch_px": 121.7
+    },
+    {
+      "id": 1,
+      "line_ids": [
+        3,
+        4,
+        5
+      ],
+      "box": [
+        1609,
+        546,
+        2414,
+        747
+      ],
+      "align": "left",
+      "font_size_px": 61.1,
+      "font_weight": 400,
+      "color": "#05070a",
+      "line_pitch_px": 70.0
+    },
+    {
+      "id": 2,
+      "line_ids": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "box": [
+        336,
+        703,
+        907,
+        1025
+      ],
+      "align": "center",
+      "font_size_px": 61.1,
+      "font_weight": 600,
+      "color": "#0f283a",
+      "line_pitch_px": 64.5
+    },
+    {
+      "id": 3,
+      "line_ids": [
+        11,
+        12
+      ],
+      "box": [
+        1611,
+        955,
+        2105,
+        1082
+      ],
+      "align": "left",
+      "font_size_px": 60.4,
+      "font_weight": 400,
+      "color": "#050606",
+      "line_pitch_px": 70.0
+    }
+  ]
+}

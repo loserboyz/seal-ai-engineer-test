@@ -1,0 +1,549 @@
+{
+  "image": "slide_2.jpg",
+  "width": 2576,
+  "height": 1438,
+  "duration_seconds": 9.0,
+  "lines": [
+    {
+      "id": 0,
+      "text": "fpis",
+      "box": [
+        2077,
+        111,
+        2359,
+        275
+      ],
+      "conf": 0.612,
+      "source": "rapidocr",
+      "style": {
+        "color": "#1e81d1",
+        "background": "#ffffff",
+        "contrast": 4.1,
+        "font_size_px": 131.9,
+        "stroke_ratio": 0.126,
+        "ink_top": 138,
+        "baseline": 233,
+        "word_strokes": null
+      },
+      "para": -1,
+      "role": "logo",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 1,
+      "text": "Tentang Perusahaan",
+      "box": [
+        191,
+        159,
+        1376,
+        281
+      ],
+      "conf": 0.83,
+      "source": "tesseract",
+      "style": {
+        "color": "#105ca1",
+        "background": "#ffffff",
+        "contrast": 6.85,
+        "font_size_px": 113.9,
+        "stroke_ratio": 0.195,
+        "ink_top": 171,
+        "baseline": 253,
+        "word_strokes": [
+          0.195,
+          0.195
+        ]
+      },
+      "para": 0,
+      "role": "text",
+      "font_weight": 700,
+      "runs": [
+        {
+          "text": "Tentang Perusahaan",
+          "weight": 700
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "profile Imoge studic",
+      "box": [
+        2245,
+        243,
+        2387,
+        265
+      ],
+      "conf": 0.841,
+      "source": "merged",
+      "style": {
+        "color": "#8da8b0",
+        "background": "#fbfbf9",
+        "contrast": 2.44,
+        "font_size_px": 16.7,
+        "stroke_ratio": 0.333,
+        "ink_top": 247,
+        "baseline": 259,
+        "word_strokes": [
+          0.333,
+          0.333,
+          0.333
+        ]
+      },
+      "para": -1,
+      "role": "logo",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 3,
+      "text": "Mengintegrasikan",
+      "box": [
+        1025,
+        799,
+        1548,
+        859
+      ],
+      "conf": 0.887,
+      "source": "tesseract",
+      "style": {
+        "color": "#e4fafe",
+        "background": "#02345f",
+        "contrast": 11.7,
+        "font_size_px": 63.9,
+        "stroke_ratio": 0.13,
+        "ink_top": 802,
+        "baseline": 848,
+        "word_strokes": null
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Mengintegrasikan",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Berdiri 19 Juli 2011",
+      "box": [
+        273,
+        800,
+        776,
+        850
+      ],
+      "conf": 0.894,
+      "source": "merged",
+      "style": {
+        "color": "#e5fbff",
+        "background": "#023460",
+        "contrast": 11.79,
+        "font_size_px": 65.3,
+        "stroke_ratio": 0.128,
+        "ink_top": 801,
+        "baseline": 848,
+        "word_strokes": [
+          0.128,
+          0.128,
+          0.128,
+          0.128
+        ]
+      },
+      "para": 1,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Berdiri 19 Juli 2011",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Tim 41 karyawan",
+      "box": [
+        1810,
+        797,
+        2289,
+        860
+      ],
+      "conf": 0.871,
+      "source": "tesseract",
+      "style": {
+        "color": "#e4fafe",
+        "background": "#01345f",
+        "contrast": 11.7,
+        "font_size_px": 65.3,
+        "stroke_ratio": 0.128,
+        "ink_top": 801,
+        "baseline": 848,
+        "word_strokes": [
+          0.128,
+          0.128,
+          0.128
+        ]
+      },
+      "para": 3,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Tim 41 karyawan",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "di Malang, sebagai",
+      "box": [
+        254,
+        870,
+        795,
+        935
+      ],
+      "conf": 0.838,
+      "source": "tesseract",
+      "style": {
+        "color": "#e5fbff",
+        "background": "#01345f",
+        "contrast": 11.81,
+        "font_size_px": 66.7,
+        "stroke_ratio": 0.125,
+        "ink_top": 874,
+        "baseline": 922,
+        "word_strokes": [
+          0.133,
+          0.125,
+          0.125
+        ]
+      },
+      "para": 1,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "di Malang, sebagai",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "desain, riset, dan",
+      "box": [
+        1041,
+        872,
+        1531,
+        934
+      ],
+      "conf": 0.86,
+      "source": "tesseract",
+      "style": {
+        "color": "#e4fbff",
+        "background": "#02335f",
+        "contrast": 11.91,
+        "font_size_px": 66.7,
+        "stroke_ratio": 0.125,
+        "ink_top": 874,
+        "baseline": 922,
+        "word_strokes": [
+          0.125,
+          0.125,
+          0.125
+        ]
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "desain, riset, dan",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "profesional muda di",
+      "box": [
+        1762,
+        865,
+        2337,
+        935
+      ],
+      "conf": 0.875,
+      "source": "tesseract",
+      "style": {
+        "color": "#e5fbff",
+        "background": "#01345f",
+        "contrast": 11.81,
+        "font_size_px": 66.7,
+        "stroke_ratio": 0.125,
+        "ink_top": 874,
+        "baseline": 922,
+        "word_strokes": [
+          0.125,
+          0.125,
+          0.125
+        ]
+      },
+      "para": 3,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "profesional muda di",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "PT Link Apisindo",
+      "box": [
+        284,
+        943,
+        763,
+        1006
+      ],
+      "conf": 0.889,
+      "source": "tesseract",
+      "style": {
+        "color": "#e4fcff",
+        "background": "#023460",
+        "contrast": 11.83,
+        "font_size_px": 63.9,
+        "stroke_ratio": 0.13,
+        "ink_top": 949,
+        "baseline": 995,
+        "word_strokes": [
+          0.13,
+          0.139,
+          0.13
+        ]
+      },
+      "para": 1,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "PT Link Apisindo",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "teknologi mutakhir.",
+      "box": [
+        1001,
+        943,
+        1568,
+        1009
+      ],
+      "conf": 0.866,
+      "source": "tesseract",
+      "style": {
+        "color": "#e4fcff",
+        "background": "#013460",
+        "contrast": 11.84,
+        "font_size_px": 66.7,
+        "stroke_ratio": 0.125,
+        "ink_top": 947,
+        "baseline": 995,
+        "word_strokes": [
+          0.125,
+          0.125
+        ]
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "teknologi mutakhir.",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "IT, desain, dan",
+      "box": [
+        1847,
+        947,
+        2251,
+        1003
+      ],
+      "conf": 0.694,
+      "source": "tesseract",
+      "style": {
+        "color": "#e4fcff",
+        "background": "#01345f",
+        "contrast": 11.86,
+        "font_size_px": 65.3,
+        "stroke_ratio": 0.128,
+        "ink_top": 948,
+        "baseline": 995,
+        "word_strokes": [
+          0.128,
+          0.128,
+          0.128
+        ]
+      },
+      "para": 3,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "IT, desain, dan",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Media.",
+      "box": [
+        427,
+        1017,
+        621,
+        1078
+      ],
+      "conf": 0.825,
+      "source": "tesseract",
+      "style": {
+        "color": "#e3fafe",
+        "background": "#01345f",
+        "contrast": 11.69,
+        "font_size_px": 66.7,
+        "stroke_ratio": 0.133,
+        "ink_top": 1021,
+        "baseline": 1069,
+        "word_strokes": null
+      },
+      "para": 1,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Media.",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "videografi.",
+      "box": [
+        1898,
+        1017,
+        2198,
+        1084
+      ],
+      "conf": 0.893,
+      "source": "tesseract",
+      "style": {
+        "color": "#e4fafe",
+        "background": "#01345f",
+        "contrast": 11.71,
+        "font_size_px": 65.3,
+        "stroke_ratio": 0.128,
+        "ink_top": 1021,
+        "baseline": 1068,
+        "word_strokes": null
+      },
+      "para": 3,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "videografi.",
+          "weight": 400
+        }
+      ]
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "line_ids": [
+        1
+      ],
+      "box": [
+        191,
+        159,
+        1376,
+        281
+      ],
+      "align": "left",
+      "font_size_px": 113.9,
+      "font_weight": 700,
+      "color": "#105ca1",
+      "line_pitch_px": 136.7
+    },
+    {
+      "id": 1,
+      "line_ids": [
+        4,
+        6,
+        9,
+        12
+      ],
+      "box": [
+        254,
+        800,
+        795,
+        1078
+      ],
+      "align": "center",
+      "font_size_px": 66.0,
+      "font_weight": 400,
+      "color": "#e4fbff",
+      "line_pitch_px": 74.0
+    },
+    {
+      "id": 2,
+      "line_ids": [
+        3,
+        7,
+        10
+      ],
+      "box": [
+        1001,
+        799,
+        1568,
+        1009
+      ],
+      "align": "center",
+      "font_size_px": 66.7,
+      "font_weight": 400,
+      "color": "#e4fbff",
+      "line_pitch_px": 73.5
+    },
+    {
+      "id": 3,
+      "line_ids": [
+        5,
+        8,
+        11,
+        13
+      ],
+      "box": [
+        1762,
+        797,
+        2337,
+        1084
+      ],
+      "align": "center",
+      "font_size_px": 65.3,
+      "font_weight": 400,
+      "color": "#e4fafe",
+      "line_pitch_px": 73.0
+    }
+  ]
+}

@@ -1,0 +1,721 @@
+{
+  "image": "slide_4.jpg",
+  "width": 2576,
+  "height": 1438,
+  "duration_seconds": 13.9,
+  "lines": [
+    {
+      "id": 0,
+      "text": "fpis",
+      "box": [
+        2169,
+        50,
+        2442,
+        217
+      ],
+      "conf": 0.68,
+      "source": "rapidocr",
+      "style": {
+        "color": "#1f7ecd",
+        "background": "#ffffff",
+        "contrast": 4.26,
+        "font_size_px": 131.9,
+        "stroke_ratio": 0.118,
+        "ink_top": 79,
+        "baseline": 174,
+        "word_strokes": null
+      },
+      "para": -1,
+      "role": "logo",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 1,
+      "text": "Ekosistem Inovasi Terintegrasi",
+      "box": [
+        136,
+        112,
+        1453,
+        211
+      ],
+      "conf": 0.897,
+      "source": "tesseract",
+      "style": {
+        "color": "#155a98",
+        "background": "#ffffff",
+        "contrast": 7.12,
+        "font_size_px": 90.3,
+        "stroke_ratio": 0.185,
+        "ink_top": 126,
+        "baseline": 191,
+        "word_strokes": [
+          0.185,
+          0.185,
+          0.185
+        ]
+      },
+      "para": 0,
+      "role": "text",
+      "font_weight": 700,
+      "runs": [
+        {
+          "text": "Ekosistem Inovasi Terintegrasi",
+          "weight": 700
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "profis imoge studio",
+      "box": [
+        2320,
+        183,
+        2476,
+        205
+      ],
+      "conf": 0.906,
+      "source": "merged",
+      "style": {
+        "color": "#84a7af",
+        "background": "#fafbf9",
+        "contrast": 2.49,
+        "font_size_px": 16.7,
+        "stroke_ratio": 0.333,
+        "ink_top": 187,
+        "baseline": 199,
+        "word_strokes": [
+          0.366,
+          0.333,
+          0.333
+        ]
+      },
+      "para": -1,
+      "role": "logo",
+      "font_weight": 400,
+      "runs": []
+    },
+    {
+      "id": 3,
+      "text": "Research",
+      "box": [
+        766,
+        546,
+        977,
+        587
+      ],
+      "conf": 0.879,
+      "source": "tesseract",
+      "style": {
+        "color": "#e1f9ff",
+        "background": "#02315c",
+        "contrast": 12.01,
+        "font_size_px": 51.4,
+        "stroke_ratio": 0.162,
+        "ink_top": 547,
+        "baseline": 584,
+        "word_strokes": null
+      },
+      "para": 1,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Research",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Human",
+      "box": [
+        1620,
+        539,
+        1794,
+        585
+      ],
+      "conf": 0.759,
+      "source": "tesseract",
+      "style": {
+        "color": "#e1faff",
+        "background": "#01315f",
+        "contrast": 12.03,
+        "font_size_px": 50.0,
+        "stroke_ratio": 0.167,
+        "ink_top": 543,
+        "baseline": 579,
+        "word_strokes": null
+      },
+      "para": 3,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Human",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Filosofi Sarang",
+      "box": [
+        1128,
+        582,
+        1447,
+        634
+      ],
+      "conf": 0.835,
+      "source": "tesseract",
+      "style": {
+        "color": "#c3faff",
+        "background": "#0267c3",
+        "contrast": 4.94,
+        "font_size_px": 45.8,
+        "stroke_ratio": 0.182,
+        "ink_top": 589,
+        "baseline": 622,
+        "word_strokes": [
+          0.182,
+          0.182
+        ]
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Filosofi Sarang",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Center",
+      "box": [
+        791,
+        598,
+        950,
+        645
+      ],
+      "conf": 0.851,
+      "source": "tesseract",
+      "style": {
+        "color": "#e0f9fe",
+        "background": "#01325d",
+        "contrast": 11.85,
+        "font_size_px": 47.2,
+        "stroke_ratio": 0.176,
+        "ink_top": 603,
+        "baseline": 637,
+        "word_strokes": null
+      },
+      "para": 1,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Center",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Resource",
+      "box": [
+        1602,
+        594,
+        1814,
+        640
+      ],
+      "conf": 0.883,
+      "source": "tesseract",
+      "style": {
+        "color": "#e1f9ff",
+        "background": "#01315f",
+        "contrast": 11.95,
+        "font_size_px": 48.6,
+        "stroke_ratio": 0.171,
+        "ink_top": 597,
+        "baseline": 632,
+        "word_strokes": null
+      },
+      "para": 3,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Resource",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Lebah",
+      "box": [
+        1219,
+        636,
+        1356,
+        678
+      ],
+      "conf": 0.811,
+      "source": "tesseract",
+      "style": {
+        "color": "#c5fbff",
+        "background": "#0266c2",
+        "contrast": 5.06,
+        "font_size_px": 45.8,
+        "stroke_ratio": 0.182,
+        "ink_top": 639,
+        "baseline": 672,
+        "word_strokes": null
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Lebah",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "menghubungkan",
+      "box": [
+        1110,
+        690,
+        1464,
+        727
+      ],
+      "conf": 0.872,
+      "source": "tesseract",
+      "style": {
+        "color": "#c4fbff",
+        "background": "#0466c3",
+        "contrast": 5.03,
+        "font_size_px": 47.2,
+        "stroke_ratio": 0.176,
+        "ink_top": 688,
+        "baseline": 722,
+        "word_strokes": null
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "menghubungkan",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "riset, talenta, teknologi,",
+      "box": [
+        1046,
+        739,
+        1536,
+        779
+      ],
+      "conf": 0.879,
+      "source": "tesseract",
+      "style": {
+        "color": "#c3faff",
+        "background": "#0367c1",
+        "contrast": 4.96,
+        "font_size_px": 43.1,
+        "stroke_ratio": 0.194,
+        "ink_top": 741,
+        "baseline": 772,
+        "word_strokes": [
+          0.194,
+          0.194,
+          0.194
+        ]
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "riset, talenta, teknologi,",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "dan pasar secara",
+      "box": [
+        1103,
+        787,
+        1477,
+        834
+      ],
+      "conf": 0.869,
+      "source": "tesseract",
+      "style": {
+        "color": "#c3f9fe",
+        "background": "#0465c4",
+        "contrast": 5.0,
+        "font_size_px": 47.2,
+        "stroke_ratio": 0.176,
+        "ink_top": 788,
+        "baseline": 822,
+        "word_strokes": [
+          0.176,
+          0.176,
+          0.176
+        ]
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "dan pasar secara",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "harmonis.",
+      "box": [
+        1182,
+        838,
+        1393,
+        878
+      ],
+      "conf": 0.842,
+      "source": "tesseract",
+      "style": {
+        "color": "#c1fbff",
+        "background": "#0266c2",
+        "contrast": 5.03,
+        "font_size_px": 47.2,
+        "stroke_ratio": 0.176,
+        "ink_top": 837,
+        "baseline": 871,
+        "word_strokes": null
+      },
+      "para": 2,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "harmonis.",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Partner lintas",
+      "box": [
+        723,
+        991,
+        1027,
+        1033
+      ],
+      "conf": 0.911,
+      "source": "tesseract",
+      "style": {
+        "color": "#e1f9ff",
+        "background": "#01315e",
+        "contrast": 11.98,
+        "font_size_px": 47.2,
+        "stroke_ratio": 0.176,
+        "ink_top": 994,
+        "baseline": 1028,
+        "word_strokes": [
+          0.176,
+          0.176
+        ]
+      },
+      "para": 4,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Partner lintas",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Services",
+      "box": [
+        1610,
+        1017,
+        1806,
+        1061
+      ],
+      "conf": 0.872,
+      "source": "tesseract",
+      "style": {
+        "color": "#dff8ff",
+        "background": "#013260",
+        "contrast": 11.69,
+        "font_size_px": 48.6,
+        "stroke_ratio": 0.171,
+        "ink_top": 1019,
+        "baseline": 1054,
+        "word_strokes": null
+      },
+      "para": 5,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "Services",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "sektor",
+      "box": [
+        801,
+        1045,
+        948,
+        1089
+      ],
+      "conf": 0.852,
+      "source": "tesseract",
+      "style": {
+        "color": "#e0f8ff",
+        "background": "#02325e",
+        "contrast": 11.75,
+        "font_size_px": 48.6,
+        "stroke_ratio": 0.171,
+        "ink_top": 1047,
+        "baseline": 1082,
+        "word_strokes": null
+      },
+      "para": 4,
+      "role": "text",
+      "font_weight": 600,
+      "runs": [
+        {
+          "text": "sektor",
+          "weight": 600
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Kolaborasi strategis dengan pemerintah, industri, akademisi,",
+      "box": [
+        512,
+        1236,
+        2061,
+        1293
+      ],
+      "conf": 0.931,
+      "source": "tesseract",
+      "style": {
+        "color": "#11202b",
+        "background": "#fefefe",
+        "contrast": 16.46,
+        "font_size_px": 55.6,
+        "stroke_ratio": 0.15,
+        "ink_top": 1241,
+        "baseline": 1281,
+        "word_strokes": [
+          0.15,
+          0.15,
+          0.15,
+          0.15,
+          0.15,
+          0.15
+        ]
+      },
+      "para": 6,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "Kolaborasi strategis dengan pemerintah, industri, akademisi,",
+          "weight": 400
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "dan startup untuk inovasi berkelanjutan.",
+      "box": [
+        770,
+        1298,
+        1803,
+        1356
+      ],
+      "conf": 0.91,
+      "source": "tesseract",
+      "style": {
+        "color": "#12202c",
+        "background": "#ffffff",
+        "contrast": 16.55,
+        "font_size_px": 55.6,
+        "stroke_ratio": 0.15,
+        "ink_top": 1305,
+        "baseline": 1345,
+        "word_strokes": [
+          0.15,
+          0.15,
+          0.15,
+          0.15,
+          0.15
+        ]
+      },
+      "para": 6,
+      "role": "text",
+      "font_weight": 400,
+      "runs": [
+        {
+          "text": "dan startup untuk inovasi berkelanjutan.",
+          "weight": 400
+        }
+      ]
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": 0,
+      "line_ids": [
+        1
+      ],
+      "box": [
+        136,
+        112,
+        1453,
+        211
+      ],
+      "align": "left",
+      "font_size_px": 90.3,
+      "font_weight": 700,
+      "color": "#155a98",
+      "line_pitch_px": 108.4
+    },
+    {
+      "id": 1,
+      "line_ids": [
+        3,
+        6
+      ],
+      "box": [
+        766,
+        546,
+        977,
+        645
+      ],
+      "align": "center",
+      "font_size_px": 49.3,
+      "font_weight": 600,
+      "color": "#e0f9fe",
+      "line_pitch_px": 53.0
+    },
+    {
+      "id": 2,
+      "line_ids": [
+        5,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "box": [
+        1046,
+        582,
+        1536,
+        878
+      ],
+      "align": "center",
+      "font_size_px": 46.5,
+      "font_weight": 600,
+      "color": "#c3faff",
+      "line_pitch_px": 50.0
+    },
+    {
+      "id": 3,
+      "line_ids": [
+        4,
+        7
+      ],
+      "box": [
+        1602,
+        539,
+        1814,
+        640
+      ],
+      "align": "center",
+      "font_size_px": 49.3,
+      "font_weight": 600,
+      "color": "#e1faff",
+      "line_pitch_px": 53.0
+    },
+    {
+      "id": 4,
+      "line_ids": [
+        13,
+        15
+      ],
+      "box": [
+        723,
+        991,
+        1027,
+        1089
+      ],
+      "align": "center",
+      "font_size_px": 47.9,
+      "font_weight": 600,
+      "color": "#e0f8ff",
+      "line_pitch_px": 54.0
+    },
+    {
+      "id": 5,
+      "line_ids": [
+        14
+      ],
+      "box": [
+        1610,
+        1017,
+        1806,
+        1061
+      ],
+      "align": "left",
+      "font_size_px": 48.6,
+      "font_weight": 600,
+      "color": "#dff8ff",
+      "line_pitch_px": 58.3
+    },
+    {
+      "id": 6,
+      "line_ids": [
+        16,
+        17
+      ],
+      "box": [
+        512,
+        1236,
+        2061,
+        1356
+      ],
+      "align": "center",
+      "font_size_px": 55.6,
+      "font_weight": 400,
+      "color": "#12202c",
+      "line_pitch_px": 64.0
+    }
+  ]
+}

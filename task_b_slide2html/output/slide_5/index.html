@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>slide_5</title>
+<style>
+  :root { --font: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #20232a; font-family: system-ui, sans-serif; color: #e6e6e6; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 16px; }
+  .toolbar b { margin-right: 8px; }
+  .toolbar button { background: #3a3f4b; color: #fff; border: 1px solid #555; border-radius: 6px;
+                     padding: 6px 12px; cursor: pointer; font-size: 13px; }
+  .toolbar button.on { background: #2f6fde; border-color: #2f6fde; }
+  .stage { padding: 0 16px 16px; }
+  .slide { position: relative; margin: 0 auto; overflow: hidden; container-type: inline-size;
+            aspect-ratio: 2576 / 1438; width: min(100%, calc((100vh - 90px) * 1.79138)); }
+  .slide img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; user-select: none; }
+  .slide img.original { opacity: 0; transition: opacity .2s; }
+  .text-layer { position: absolute; inset: 0; }
+  .line { position: absolute; white-space: nowrap; font-family: var(--font); line-height: 1.2;
+           outline: none; cursor: text; }
+  .line:focus { outline: 2px solid rgba(47,111,222,.8); outline-offset: 2px; }
+  .show-boxes .line { outline: 1px dashed rgba(255,60,60,.9); }
+  .hide-text .text-layer { visibility: hidden; }
+  .compare img.original { opacity: .5; }
+  .use-original img.original { opacity: 1; }
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <b>slide_5</b>
+  <button data-toggle="show-boxes">Kotak teks</button>
+  <button data-toggle="hide-text">Sembunyikan teks HTML</button>
+  <button data-toggle="use-original">Latar asli (lihat double text)</button>
+  <button data-toggle="compare">Bandingkan dgn asli (50%)</button>
+  <button id="download">Unduh HTML hasil edit</button>
+  <span style="opacity:.7">Klik teks pada slide untuk mengedit.</span>
+</div>
+<div class="stage">
+  <div class="slide" id="slide">
+    <img class="bg" src="background.jpg" alt="latar slide tanpa teks">
+    <img class="original" src="original.jpg" alt="slide asli">
+    <div class="text-layer">
+      <!-- paragraf 0 (left) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="0" data-baseline="0.14186" data-target-width="0.58113" style="left:4.697%;top:8.414%;width:58.113%;height:7.163%;font-size:3.936cqw;font-weight:700;color:#12629f;text-align:left">Jangkauan Pasar dan Kontak</span>
+      <!-- paragraf 1 (left) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="1" data-baseline="0.41307" data-target-width="0.27717" style="left:62.500%;top:37.969%;width:27.717%;height:3.755%;font-size:2.372cqw;font-weight:400;color:#05070a;text-align:left"><span style="font-weight:600">Lokasi:</span> Jl. Akordeon, Perum.</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="1" data-baseline="0.46175" data-target-width="0.31250" style="left:62.461%;top:42.907%;width:31.250%;height:4.033%;font-size:2.372cqw;font-weight:400;color:#05070a;text-align:left">Bumi Tunggulwulung Indah G/8,</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="1" data-baseline="0.51043" data-target-width="0.26359" style="left:62.500%;top:47.844%;width:26.359%;height:4.103%;font-size:2.372cqw;font-weight:400;color:#05070a;text-align:left">Malang, Jawa Timur 65143.</span>
+      <!-- paragraf 2 (center) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.52086" data-target-width="0.16033" style="left:16.227%;top:48.887%;width:16.033%;height:3.964%;font-size:2.372cqw;font-weight:600;color:#0f283a;text-align:center">Melayani pasar</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.56676" data-target-width="0.22166" style="left:13.043%;top:53.408%;width:22.166%;height:3.964%;font-size:2.372cqw;font-weight:600;color:#0f283a;text-align:center">industri, pemerintah,</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.61057" data-target-width="0.10675" style="left:18.944%;top:57.858%;width:10.675%;height:4.172%;font-size:2.372cqw;font-weight:600;color:#0f283a;text-align:center">dan pasar</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.65508" data-target-width="0.13859" style="left:17.391%;top:62.517%;width:13.859%;height:3.268%;font-size:2.372cqw;font-weight:600;color:#0f283a;text-align:center">internasional</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="2" data-baseline="0.70028" data-target-width="0.07531" style="left:20.458%;top:66.273%;width:7.531%;height:5.007%;font-size:2.372cqw;font-weight:600;color:#0f283a;text-align:center">global.</span>
+      <!-- paragraf 3 (left) -->
+      <span class="line" contenteditable="true" spellcheck="false" data-para="3" data-baseline="0.69541" data-target-width="0.08851" style="left:62.539%;top:66.412%;width:8.851%;height:3.408%;font-size:2.345cqw;font-weight:700;color:#050606;text-align:left">Website:</span>
+      <span class="line" contenteditable="true" spellcheck="false" data-para="3" data-baseline="0.74409" data-target-width="0.19177" style="left:62.539%;top:71.140%;width:19.177%;height:4.103%;font-size:2.345cqw;font-weight:400;color:#050606;text-align:left">profileimage.studio</span>
+    </div>
+  </div>
+</div>
+<script>
+// ---------- penyesuaian lebar & garis dasar setelah font termuat ----------
+const slide = document.getElementById("slide");
+const canvas = document.createElement("canvas").getContext("2d");
+
+function fit() {
+  const W = slide.clientWidth, H = slide.clientHeight;
+  for (const el of slide.querySelectorAll(".line")) {
+    const cs = getComputedStyle(el);
+    const fontPx = parseFloat(cs.fontSize);
+    // 1) lebar: atur letter-spacing agar teks selebar kotak OCR (lewati baris yang sudah diedit)
+    if (!el.dataset.edited) {
+      el.style.letterSpacing = "0px";
+      el.style.width = "auto";
+      const natural = el.getBoundingClientRect().width;
+      const target = parseFloat(el.dataset.targetWidth) * W;
+      const n = Math.max(el.textContent.length - 1, 1);
+      let ls = (target - natural) / n;
+      ls = Math.max(-0.12 * fontPx, Math.min(0.12 * fontPx, ls));
+      el.style.letterSpacing = ls.toFixed(2) + "px";
+      el.style.width = (parseFloat(el.dataset.targetWidth) * 100).toFixed(3) + "%";
+    }
+    // 2) garis dasar: hitung posisi baseline di dalam kotak baris lalu geser top
+    canvas.font = `${cs.fontWeight} ${fontPx}px ${cs.fontFamily}`;
+    const m = canvas.measureText("Hg");
+    const asc = m.fontBoundingBoxAscent ?? fontPx * 0.9;
+    const desc = m.fontBoundingBoxDescent ?? fontPx * 0.25;
+    const lineH = fontPx * 1.2;
+    const baselineInBox = (lineH - (asc + desc)) / 2 + asc;
+    const top = parseFloat(el.dataset.baseline) * H - baselineInBox;
+    el.style.top = (top / H * 100).toFixed(3) + "%";
+    el.style.height = (lineH / H * 100).toFixed(3) + "%";
+  }
+}
+document.fonts.ready.then(fit);
+new ResizeObserver(fit).observe(slide);
+slide.addEventListener("input", e => {
+  const el = e.target.closest(".line");
+  if (el) { el.dataset.edited = "1"; el.style.width = "auto"; }
+});
+
+// ---------- tombol toolbar ----------
+for (const btn of document.querySelectorAll("[data-toggle]")) {
+  btn.addEventListener("click", () => {
+    slide.classList.toggle(btn.dataset.toggle);
+    btn.classList.toggle("on");
+  });
+}
+document.getElementById("download").addEventListener("click", () => {
+  const blob = new Blob(["<!DOCTYPE html>\n" + document.documentElement.outerHTML], {type: "text/html"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "slide_edited.html";
+  a.click();
+});
+</script>
+</body>
+</html>
