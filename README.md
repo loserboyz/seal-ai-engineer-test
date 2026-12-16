@@ -1,43 +1,71 @@
-# SEAL — AI Engineer Intern Technical Test
+# SEAL — AI Engineer (Intern) Technical Test
 
-> Dokumen ini masih draf dan akan dilengkapi seiring pengerjaan.
+Repositori ini berisi dua tugas. Masing-masing berdiri sendiri di foldernya, dengan `requirements.txt`,
+virtual environment, dan README sendiri.
 
-| Bagian | Folder | Status |
-|---|---|---|
-| A. Multimodal RAG (FastAPI + LangChain) | `task_a_rag/` | Tahap 1: parsing ✅ |
-| B. Layout-aware text extraction (slide → HTML) | `task_b_slide2html/` | Belum mulai |
+| Tugas | Folder | Ringkasan | Hasil |
+|---|---|---|---|
+| **A. Multimodal RAG** | [`task_a_rag/`](task_a_rag/) | REST API (FastAPI + LangChain) untuk tanya-jawab atas PDF berisi teks, tabel, grafik, infografis, dan gambar; jawaban disertai halaman sumber | 6/6 pertanyaan uji benar · Hit@3 retrieval 100% |
+| **B. Layout Aware Text Extraction** | [`task_b_slide2html/`](task_b_slide2html/) | Pipeline Python yang mengubah gambar slide menjadi HTML (lapisan gambar latar + lapisan teks `<span>` berposisi), lengkap dengan warna, ukuran font, dan ketebalan | 5 slide · teks bisa diedit · tanpa *double text* (inpainting) |
 
-## Task A — Multimodal RAG
+**Video demo:** _(tautan video)_
 
-### Setup
-```bash
+## Tugas A — Multimodal RAG
+
+```
+PDF ──► parsing hybrid (PyMuPDF + Gemini Vision + warna vektor grafik)
+    ──► chunk per elemen (text/table/chart/infographic/image) + metadata halaman
+    ──► embedding Gemini ──► ChromaDB
+pertanyaan ──► retrieval top-k ──► LLM (jawab hanya dari konteks) ──► jawaban + halaman sumber
+```
+
+- Endpoint: `POST /ingest` (unggah PDF), `POST /query` (bertanya), `GET /health`.
+- Stack: FastAPI, LangChain, PyMuPDF, Gemini (`gemini-3.5-flash-lite`, `gemini-embedding-001`), ChromaDB.
+- Detail, cara menjalankan, dan evaluasi: [task_a_rag/README.md](task_a_rag/README.md).
+
+Mulai cepat:
+
+```powershell
 cd task_a_rag
 python -m venv .venv
-source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-cp .env.example .env               # lalu isi GOOGLE_API_KEY
-python -m scripts.list_models      # pilih nama model, isi ke .env
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+copy .env.example .env          # isi GOOGLE_API_KEY
+uvicorn app.main:app --reload   # buka http://127.0.0.1:8000/docs
 ```
 
-### Tahap 1 — Parsing multimodal
-```bash
-# Baseline: text layer saja (tanpa API)
-python -m scripts.parse_pdf data/raw/Laporan_Keuangan_Bank_Mandiri_2025.pdf --no-vision
+## Tugas B — Layout Aware Text Extraction
 
-# Hybrid: text layer + Gemini Vision (9 request, di-cache per halaman)
-python -m scripts.parse_pdf data/raw/Laporan_Keuangan_Bank_Mandiri_2025.pdf
 ```
-Hasil: `data/parsed/<nama>_<mode>.json`
+gambar slide ──► OCR hybrid (RapidOCR deteksi + Tesseract spasi)
+             ──► gaya per baris (warna, kontras, ukuran font, ketebalan, garis dasar)
+             ──► saring dekorasi & logo, kelompokkan paragraf
+             ──► inpainting (hapus teks dari gambar) ──► HTML (latar + <span contenteditable>)
+```
 
-**Kenapa hybrid?** Text layer PDF punya angka yang akurat, tetapi:
-- Grafik donat: persentase terekstrak **tanpa label** dan urutannya tidak sama dengan legenda
-  (hlm 6: `20,57% 39,31% 40,12%`; padahal Giro = 39,31%, Tabungan = 40,12%, Deposito = 20,57%).
-- Infografis alur pengaduan (hlm 8): urutan langkah teracak; urutan hanya terlihat dari panah.
-- Gambar saluran pengaduan (hlm 9): teks terpotong-potong dan sebagian terduplikasi.
+- Berjalan lokal di CPU, tanpa API berbayar.
+- Hasil siap dilihat tanpa instalasi: buka [`task_b_slide2html/output/index.html`](task_b_slide2html/output/index.html)
+  setelah repo di-clone/diunduh.
+- Detail, cara menjalankan, dan keterbatasan: [task_b_slide2html/README.md](task_b_slide2html/README.md).
 
-Karena itu setiap halaman dirender menjadi gambar lalu dikirim ke Gemini **bersama** text layer-nya:
-gambar dipakai untuk tata letak dan pasangan label-nilai, text layer untuk angka yang persis.
-Output-nya berupa elemen terstruktur (`text`, `table`, `chart`, `infographic`, `image`).
+Mulai cepat (perlu [Tesseract OCR](https://github.com/UB-Mannheim/tesseract/wiki) terinstal):
 
-**Metadata per halaman:** `page` (nomor halaman PDF, 1–9, sesuai acuan soal), `printed_page`
-(nomor tercetak, mis. 338), `chapter` (bab, dari teks vertikal di tab samping).
+```powershell
+cd task_b_slide2html
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python -m scripts.build_html --reextract   # lalu buka output\index.html di browser
+```
+
+## Struktur repositori
+
+```
+seal-ai-engineer-test/
+├─ task_a_rag/          Tugas A — Multimodal RAG (FastAPI + LangChain)
+├─ task_b_slide2html/   Tugas B — Slide image → HTML
+├─ .gitignore           .env, .venv, cache & database lokal tidak ikut di-commit
+└─ README.md
+```
+
+Lingkungan uji: Windows 11, Python 3.11.
